@@ -1,0 +1,95 @@
+﻿{
+    "result":  [
+                   {
+                       "ID":  "1",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "NEW",
+                       "NAME":  "Новый заказ",
+                       "NAME_INIT":  "Не обработан",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#39a8ef",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39a8ef"
+                                 }
+                   },
+                   {
+                       "ID":  "184",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "3",
+                       "NAME":  "В работе",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#00a650",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#00a650"
+                                 }
+                   },
+                   {
+                       "ID":  "432",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "6",
+                       "NAME":  "Передано дилеру",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#bd8bc0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#bd8bc0"
+                                 }
+                   },
+                   {
+                       "ID":  "7",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "CONVERTED",
+                       "NAME":  "Качественный лид",
+                       "NAME_INIT":  "Качественный лид",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7BD500"
+                                 }
+                   },
+                   {
+                       "ID":  "9",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "JUNK",
+                       "NAME":  "Некачественный лид",
+                       "NAME_INIT":  "Некачественный лид",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#FF5752"
+                                 }
+                   }
+               ],
+    "total":  5,
+    "time":  {
+                 "start":  1763811658,
+                 "finish":  1763811658.165755,
+                 "duration":  0.165755033493042,
+                 "processing":  0,
+                 "date_start":  "2025-11-22T14:40:58+03:00",
+                 "date_finish":  "2025-11-22T14:40:58+03:00",
+                 "operating_reset_at":  1763812258,
+                 "operating":  0
+             }
+}

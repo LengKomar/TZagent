@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<style>
+  @page {
+    size: A4;
+    margin: 1.5cm 1.2cm 1.5cm 1.2cm;
+    @top-center {
+      content: element(header);
+      font-size: 8pt;
+      color: #666;
+    }
+    @bottom-center {
+      content: counter(page);
+      font-size: 8pt;
+      color: #666;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.5;
+    color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* ===== TITLE PAGE ===== */
+  .title-page {
+    page-break-after: always;
+    text-align: center;
+    padding-top: 80px;
+  }
+  .title-page .doc-type {
+    font-size: 14pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+  }
+  .title-page .doc-subtitle {
+    font-size: 13pt;
+    margin-bottom: 4px;
+  }
+  .title-page .doc-company {
+    font-size: 11pt;
+    color: #444;
+    margin-bottom: 60px;
+  }
+  .title-page .contractor-name {
+    font-size: 22pt;
+    font-weight: 900;
+    color: #c0392b;
+    margin-bottom: 2px;
+  }
+  .title-page .contractor-slogan {
+    font-size: 8pt;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #666;
+    margin-bottom: 50px;
+  }
+  .title-page .info-block {
+    display: inline-block;
+    text-align: left;
+    margin-top: 30px;
+    font-size: 9pt;
+  }
+  .title-page .info-block .label {
+    font-weight: 600;
+  }
+  .title-page .info-block div {
+    margin-bottom: 6px;
+  }
+
+  /* ===== CONTENT PAGES ===== */
+  h2 {
+    font-size: 13pt;
+    border-bottom: 2px solid #c0392b;
+    padding-bottom: 4px;
+    margin-top: 24px;
+    page-break-after: avoid;
+  }
+
+  h3 {
+    font-size: 11pt;
+    margin-top: 18px;
+  }
+
+  /* Tasks list */
+  .task-block {
+    margin-bottom: 16px;
+  }
+  .task-block-title {
+    font-weight: 700;
+    font-size: 11pt;
+    margin-bottom: 6px;
+  }
+  .task-item {
+    margin-left: 20px;
+    margin-bottom: 4px;
+  }
+  .task-item .letter {
+    display: inline-block;
+    width: 20px;
+    font-weight: 600;
+  }
+
+  /* Diagram container */
+  .diagram-container {
+    margin: 16px 0;
+    page-break-inside: avoid;
+  }
+  .diagram-container img {
+    max-width: 100%;
+    height: auto;
+  }
+  .diagram-title {
+    font-weight: 600;
+    font-size: 10pt;
+    margin-bottom: 6px;
+    color: #333;
+  }
+
+  /* Integration blocks */
+  .integration-block {
+    margin: 12px 0;
+    padding: 10px 14px;
+    background: #f8f9fa;
+    border-left: 3px solid #c0392b;
+  }
+
+  /* Extra sections */
+  .extra-section {
+    margin: 16px 0;
+  }
+
+  /* Requirements */
+  .req-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  .req-list li::before {
+    content: "— ";
+    color: #c0392b;
+  }
+
+  /* Data transfer section */
+  .transfer-direction {
+    font-weight: 700;
+    font-size: 10pt;
+    margin: 10px 0 4px 0;
+    color: #555;
+  }
+  .transfer-list {
+    list-style-type: none;
+    padding: 0;
+  }
+  .transfer-list li {
+    padding: 3px 0;
+  }
+  .transfer-list li::before {
+    content: "• ";
+    color: #c0392b;
+  }
+
+  .page-break { page-break-after: always; }
+
+  pre {
+    white-space: pre-wrap;
+    font-family: inherit;
+    font-size: 10pt;
+    line-height: 1.5;
+    margin: 0;
+  }
+
+  /* ===== DATA FIELDS SCHEMA ===== */
+  .schema-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .schema-badge {
+    background: #1a56b0;
+    color: #fff;
+    font-weight: 700;
+    font-size: 10pt;
+    padding: 4px 14px;
+    border-radius: 3px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+  .schema-title {
+    margin: 0;
+    font-size: 15pt;
+    color: #1a56b0;
+    border: none;
+    font-weight: 700;
+  }
+  .entity-container {
+    border: 2px dashed #1a56b0;
+    border-radius: 8px;
+    padding: 18px 24px;
+    margin-bottom: 20px;
+    page-break-inside: avoid;
+  }
+  .entity-title {
+    font-weight: 700;
+    font-size: 11pt;
+    color: #1a56b0;
+    margin-bottom: 16px;
+  }
+  .field-group {
+    margin-bottom: 14px;
+  }
+  .field-group-header {
+    border: 1.5px solid #1a56b0;
+    border-radius: 20px;
+    display: inline-block;
+    padding: 3px 18px;
+    font-weight: 700;
+    font-size: 10pt;
+    color: #1e2d3d;
+    margin-bottom: 8px;
+    background: #f4f8ff;
+  }
+  .field-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 0 8px;
+  }
+  .field-list > li {
+    padding: 2px 0;
+    font-size: 10pt;
+  }
+  .field-enum {
+    list-style: none;
+    padding: 0;
+    margin: 2px 0 4px 22px;
+  }
+  .field-enum li {
+    font-size: 9pt;
+    color: #555;
+  }
+  .field-note {
+    color: #888;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== TITLE PAGE ===== -->
+<div class="title-page">
+  <div class="doc-type">{{ meta.title }}</div>
+  <div class="doc-subtitle">{{ meta.subtitle }}</div>
+  <div class="doc-company">для компании: {{ meta.company }}</div>
+
+  <div class="contractor-name">{{ meta.contractor }}</div>
+  <div class="contractor-slogan">{{ meta.contractor_slogan }}</div>
+
+  <div class="info-block">
+    <div><span class="label">Компания:</span> {{ meta.company }} ({{ meta.company_city }})</div>
+    <div><span class="label">Портал:</span> {{ meta.portal_url }}</div>
+    <div><span class="label">Тариф:</span> {{ meta.portal_tariff }}</div>
+    <div><span class="label">Менеджер проекта:</span> {{ meta.project_manager }}</div>
+    {% if meta.contact_person %}
+    <div><span class="label">Контактное лицо:</span> {{ meta.contact_person }}</div>
+    {% endif %}
+  </div>
+</div>
+
+<!-- ===== PAGE 2+ ===== -->
+
+{% if tasks %}
+<h2>Перечень работ</h2>
+{% for task in tasks %}
+<div class="task-block">
+  <div class="task-block-title">{{ loop.index }}. {{ task.title }}</div>
+  {% if task.subtasks %}
+  {% for st in task.subtasks %}
+  <div class="task-item">
+    {% if st.letter %}<span class="letter">{{ st.letter }}.</span>{% endif %}
+    {{ st.text }}
+    {% if st.detail %}
+    <div style="margin-left: 20px;">
+      {% for d in st.detail %}
+      <div>— {{ d }}</div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </div>
+  {% endfor %}
+  {% elif task.text %}
+  <div class="task-item">{{ task.text }}</div>
+  {% endif %}
+</div>
+{% endfor %}
+{% endif %}
+
+{% if org_structure %}
+<div class="page-break"></div>
+<h2>{{ org_structure.title }}</h2>
+<div class="diagram-container">
+  <img src="diagrams/org_structure.png" alt="Оргструктура" />
+</div>
+{% endif %}
+
+{% if funnel %}
+<div class="page-break"></div>
+<h2>{{ funnel.title }}</h2>
+<div class="diagram-container">
+  <img src="diagrams/funnel.png" alt="Воронка продаж" />
+</div>
+{% endif %}
+
+{% if data_fields %}
+<div class="page-break"></div>
+<div class="schema-header">
+  <span class="schema-badge">СХЕМА</span>
+  <h2 class="schema-title">{{ data_fields.title }}</h2>
+</div>
+{% for entity in data_fields.entities %}
+<div class="entity-container">
+  <div class="entity-title">Поля данных карточки "{{ entity.name }}"</div>
+  {% for group in entity.groups %}
+  <div class="field-group">
+    <div class="field-group-header">{{ group.name }}</div>
+    <ul class="field-list">
+      {% for field in group.fields %}
+      <li>
+        • {{ field.name }}{% if field.type %} ({{ field.type }}){% endif %}{% if field.required %} <strong style="color:#c0392b;">*</strong>{% endif %}{% if field.note %} <span class="field-note">— {{ field.note }}</span>{% endif %}
+        {% if field.enum_values %}
+        <ul class="field-enum">
+          {% for ev in field.enum_values %}
+          <li>• {{ ev }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endfor %}
+</div>
+{% endfor %}
+{% endif %}
+
+{% if bpmn_process %}
+<div class="page-break"></div>
+<div style="display:flex; align-items:center; gap:12px; margin-bottom:16px;">
+  <span style="background:#1a56b0; color:#fff; font-weight:700; font-size:10pt;
+               padding:4px 14px; border-radius:3px; letter-spacing:1px;">ПРОЦЕСС</span>
+  <h2 style="margin:0; font-size:15pt; color:#1a56b0;">{{ bpmn_process.title }}</h2>
+</div>
+<div style="page-break-inside: avoid; text-align: center;">
+  <img src="diagrams/bpmn_process.png" alt="BPMN процесс"
+       style="max-width:100%; height:auto; border:1px solid #d0e0f0; border-radius:4px;" />
+</div>
+{% endif %}
+
+{% if integrations %}
+<div class="page-break"></div>
+<h2>{{ integrations.title }}</h2>
+
+<div class="integration-block">
+  <strong>Требования к ПО "{{ integrations.external_system.name }}":</strong>
+  <ul class="req-list">
+    {% for req in integrations.external_system.requirements %}
+    <li>{{ req }}</li>
+    {% endfor %}
+  </ul>
+</div>
+
+{% for transfer in integrations.data_transfers %}
+<div class="transfer-direction">{{ transfer.direction }}</div>
+<ul class="transfer-list">
+  {% for titem in transfer["items"] %}
+  <li>{{ loop.index }}. {{ titem }}</li>
+  {% endfor %}
+</ul>
+{% endfor %}
+{% endif %}
+
+{% if extra_sections %}
+{% for section in extra_sections %}
+<h2>{{ section.title }}</h2>
+<div class="extra-section">
+  <pre>{{ section.content }}</pre>
+</div>
+{% endfor %}
+{% endif %}
+
+</body>
+</html>

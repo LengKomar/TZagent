@@ -1,0 +1,3027 @@
+﻿{
+    "result":  [
+                   {
+                       "ID":  "1",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "NEW",
+                       "NAME":  "Новый заказ",
+                       "NAME_INIT":  "Не обработан",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#39a8ef",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39a8ef"
+                                 }
+                   },
+                   {
+                       "ID":  "11",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "CALL",
+                       "NAME":  "Телефон",
+                       "NAME_INIT":  "Звонок",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "49",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "PARTNER",
+                       "NAME":  "Партнер",
+                       "NAME_INIT":  "",
+                       "SORT":  "10",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "53",
+                       "ENTITY_ID":  "EMPLOYEES",
+                       "STATUS_ID":  "EMPLOYEES_1",
+                       "NAME":  "менее 50",
+                       "NAME_INIT":  "менее 50",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "61",
+                       "ENTITY_ID":  "CALL_LIST",
+                       "STATUS_ID":  "IN_WORK",
+                       "NAME":  "В работе",
+                       "NAME_INIT":  "В работе",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "91",
+                       "ENTITY_ID":  "DEAL_TYPE",
+                       "STATUS_ID":  "SALE",
+                       "NAME":  "Продажа",
+                       "NAME_INIT":  "Продажа",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "101",
+                       "ENTITY_ID":  "DEAL_STAGE",
+                       "STATUS_ID":  "NEW",
+                       "NAME":  "Новая",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#39A8EF",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39A8EF"
+                                 }
+                   },
+                   {
+                       "ID":  "117",
+                       "ENTITY_ID":  "DEAL_STATE",
+                       "STATUS_ID":  "PLANNED",
+                       "NAME":  "В планах",
+                       "NAME_INIT":  "",
+                       "SORT":  "10",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  null,
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "125",
+                       "ENTITY_ID":  "EVENT_TYPE",
+                       "STATUS_ID":  "INFO",
+                       "NAME":  "Информация",
+                       "NAME_INIT":  "Информация",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  null,
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "131",
+                       "ENTITY_ID":  "QUOTE_STATUS",
+                       "STATUS_ID":  "DRAFT",
+                       "NAME":  "Новое",
+                       "NAME_INIT":  "Новое",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#39A8EF",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39A8EF"
+                                 }
+                   },
+                   {
+                       "ID":  "141",
+                       "ENTITY_ID":  "HONORIFIC",
+                       "STATUS_ID":  "HNR_RU_1",
+                       "NAME":  "г-н",
+                       "NAME_INIT":  "",
+                       "SORT":  "10",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "154",
+                       "ENTITY_ID":  "INDUSTRY",
+                       "STATUS_ID":  "1",
+                       "NAME":  "Опт",
+                       "NAME_INIT":  "",
+                       "SORT":  "10",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "162",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "1",
+                       "NAME":  "Партнер",
+                       "NAME_INIT":  "",
+                       "SORT":  "10",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "190",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:NEW",
+                       "NAME":  "Первичный контакт / Анкета",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#39a8ef",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39a8ef"
+                                 }
+                   },
+                   {
+                       "ID":  "222",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:NEW",
+                       "NAME":  "Первичная обработка",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#39a8ef",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39a8ef"
+                                 }
+                   },
+                   {
+                       "ID":  "272",
+                       "ENTITY_ID":  "SMART_INVOICE_STAGE_2",
+                       "STATUS_ID":  "DT31_2:N",
+                       "NAME":  "Новый",
+                       "NAME_INIT":  "Новый",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#39A8EF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "282",
+                       "ENTITY_ID":  "SMART_DOCUMENT_STAGE_4",
+                       "STATUS_ID":  "DT36_4:DRAFT",
+                       "NAME":  "Черновик",
+                       "NAME_INIT":  "Черновик",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#00A9F4",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "316",
+                       "ENTITY_ID":  "DYNAMIC_187_STAGE_12",
+                       "STATUS_ID":  "DT187_12:NEW",
+                       "NAME":  "Начало",
+                       "NAME_INIT":  "Начало",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "12",
+                       "COLOR":  "#22B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "326",
+                       "ENTITY_ID":  "DYNAMIC_167_STAGE_14",
+                       "STATUS_ID":  "DT167_14:NEW",
+                       "NAME":  "Начало",
+                       "NAME_INIT":  "Начало",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "14",
+                       "COLOR":  "#22B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "336",
+                       "ENTITY_ID":  "DYNAMIC_184_STAGE_16",
+                       "STATUS_ID":  "DT184_16:NEW",
+                       "NAME":  "Начало",
+                       "NAME_INIT":  "Начало",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "16",
+                       "COLOR":  "#22B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "346",
+                       "ENTITY_ID":  "DYNAMIC_188_STAGE_18",
+                       "STATUS_ID":  "DT188_18:NEW",
+                       "NAME":  "Начало",
+                       "NAME_INIT":  "Начало",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "18",
+                       "COLOR":  "#22B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "356",
+                       "ENTITY_ID":  "DYNAMIC_158_STAGE_20",
+                       "STATUS_ID":  "DT158_20:NEW",
+                       "NAME":  "Начало",
+                       "NAME_INIT":  "Начало",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "20",
+                       "COLOR":  "#22B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "366",
+                       "ENTITY_ID":  "DYNAMIC_171_STAGE_22",
+                       "STATUS_ID":  "DT171_22:NEW",
+                       "NAME":  "Начало",
+                       "NAME_INIT":  "Начало",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "22",
+                       "COLOR":  "#22B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "376",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_24",
+                       "STATUS_ID":  "DT39_24:DRAFT",
+                       "NAME":  "Черновик",
+                       "NAME_INIT":  "Черновик",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "24",
+                       "COLOR":  "#00A9F4",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "390",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_24",
+                       "STATUS_ID":  "DT39_24:COORDINATION",
+                       "NAME":  "Согласование",
+                       "NAME_INIT":  "Согласование",
+                       "SORT":  "10",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "24",
+                       "COLOR":  "#00C9FA",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "392",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_24",
+                       "STATUS_ID":  "DT39_24:FILLING",
+                       "NAME":  "Заполнение",
+                       "NAME_INIT":  "Заполнение",
+                       "SORT":  "10",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "24",
+                       "COLOR":  "#00C4FB",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "394",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_26",
+                       "STATUS_ID":  "DT39_26:EMPLOYEE_DRAFT",
+                       "NAME":  "Черновик",
+                       "NAME_INIT":  "Черновик",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "26",
+                       "COLOR":  "#00A9F4",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "410",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:NEW",
+                       "NAME":  "Обращение",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#39a8ef",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39a8ef"
+                                 }
+                   },
+                   {
+                       "ID":  "475",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:NEW",
+                       "NAME":  "Новый клиент",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#78cdca",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#78cdca"
+                                 }
+                   },
+                   {
+                       "ID":  "501",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:NEW",
+                       "NAME":  "Новый клиент",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#5471b9",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#5471b9"
+                                 }
+                   },
+                   {
+                       "ID":  "521",
+                       "ENTITY_ID":  "DEAL_STAGE_15",
+                       "STATUS_ID":  "C15:NEW",
+                       "NAME":  "Квалификация",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "10",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "15",
+                       "COLOR":  "#39a8ef",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39a8ef"
+                                 }
+                   },
+                   {
+                       "ID":  "13",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "EMAIL",
+                       "NAME":  "WhatsApp",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "55",
+                       "ENTITY_ID":  "EMPLOYEES",
+                       "STATUS_ID":  "EMPLOYEES_2",
+                       "NAME":  "50-250",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "63",
+                       "ENTITY_ID":  "CALL_LIST",
+                       "STATUS_ID":  "SUCCESS",
+                       "NAME":  "Успешно",
+                       "NAME_INIT":  "Успешно",
+                       "SORT":  "20",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "93",
+                       "ENTITY_ID":  "DEAL_TYPE",
+                       "STATUS_ID":  "COMPLEX",
+                       "NAME":  "Отсрочка/реализация",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "103",
+                       "ENTITY_ID":  "DEAL_STAGE",
+                       "STATUS_ID":  "PREPARATION",
+                       "NAME":  "Переговоры",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#2fc6f6",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#2fc6f6"
+                                 }
+                   },
+                   {
+                       "ID":  "119",
+                       "ENTITY_ID":  "DEAL_STATE",
+                       "STATUS_ID":  "PROCESS",
+                       "NAME":  "В работе",
+                       "NAME_INIT":  "В работе",
+                       "SORT":  "20",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  null,
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "127",
+                       "ENTITY_ID":  "EVENT_TYPE",
+                       "STATUS_ID":  "PHONE",
+                       "NAME":  "Телефонный звонок",
+                       "NAME_INIT":  "Телефонный звонок",
+                       "SORT":  "20",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  null,
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "133",
+                       "ENTITY_ID":  "QUOTE_STATUS",
+                       "STATUS_ID":  "SENT",
+                       "NAME":  "Отправлено клиенту",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#2FC6F6",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#2FC6F6"
+                                 }
+                   },
+                   {
+                       "ID":  "143",
+                       "ENTITY_ID":  "HONORIFIC",
+                       "STATUS_ID":  "HNR_RU_2",
+                       "NAME":  "г-жа",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "156",
+                       "ENTITY_ID":  "INDUSTRY",
+                       "STATUS_ID":  "2",
+                       "NAME":  "Розница",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "184",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "3",
+                       "NAME":  "В работе",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#00a650",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#00a650"
+                                 }
+                   },
+                   {
+                       "ID":  "194",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:PREPAYMENT_INVOICE",
+                       "NAME":  "КП",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#55d0e0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#55d0e0"
+                                 }
+                   },
+                   {
+                       "ID":  "224",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:PREPARATION",
+                       "NAME":  "Уточнение информации",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#2fc6f6",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#2fc6f6"
+                                 }
+                   },
+                   {
+                       "ID":  "252",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "2",
+                       "NAME":  "Ненужные",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "262",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "4",
+                       "NAME":  "Ненужные",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "274",
+                       "ENTITY_ID":  "SMART_INVOICE_STAGE_2",
+                       "STATUS_ID":  "DT31_2:S",
+                       "NAME":  "Отправлен клиенту",
+                       "NAME_INIT":  "Отправлен клиенту",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#2FC6F6",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "284",
+                       "ENTITY_ID":  "SMART_DOCUMENT_STAGE_4",
+                       "STATUS_ID":  "DT36_4:PROCESSING",
+                       "NAME":  "На согласовании",
+                       "NAME_INIT":  "На согласовании",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#00C9FA",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "318",
+                       "ENTITY_ID":  "DYNAMIC_187_STAGE_12",
+                       "STATUS_ID":  "DT187_12:PREPARATION",
+                       "NAME":  "Подготовка",
+                       "NAME_INIT":  "Подготовка",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "12",
+                       "COLOR":  "#88B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "328",
+                       "ENTITY_ID":  "DYNAMIC_167_STAGE_14",
+                       "STATUS_ID":  "DT167_14:PREPARATION",
+                       "NAME":  "Подготовка",
+                       "NAME_INIT":  "Подготовка",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "14",
+                       "COLOR":  "#88B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "338",
+                       "ENTITY_ID":  "DYNAMIC_184_STAGE_16",
+                       "STATUS_ID":  "DT184_16:PREPARATION",
+                       "NAME":  "Подготовка",
+                       "NAME_INIT":  "Подготовка",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "16",
+                       "COLOR":  "#88B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "348",
+                       "ENTITY_ID":  "DYNAMIC_188_STAGE_18",
+                       "STATUS_ID":  "DT188_18:PREPARATION",
+                       "NAME":  "Подготовка",
+                       "NAME_INIT":  "Подготовка",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "18",
+                       "COLOR":  "#88B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "358",
+                       "ENTITY_ID":  "DYNAMIC_158_STAGE_20",
+                       "STATUS_ID":  "DT158_20:PREPARATION",
+                       "NAME":  "Подготовка",
+                       "NAME_INIT":  "Подготовка",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "20",
+                       "COLOR":  "#88B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "368",
+                       "ENTITY_ID":  "DYNAMIC_171_STAGE_22",
+                       "STATUS_ID":  "DT171_22:PREPARATION",
+                       "NAME":  "Подготовка",
+                       "NAME_INIT":  "Подготовка",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "22",
+                       "COLOR":  "#88B9FF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "396",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_26",
+                       "STATUS_ID":  "DT39_26:EMPLOYEE_COORDINATION",
+                       "NAME":  "Согласование",
+                       "NAME_INIT":  "Согласование",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "26",
+                       "COLOR":  "#00C9FA",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "412",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:PREPARATION",
+                       "NAME":  "Заявка",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#2fc6f6",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#2fc6f6"
+                                 }
+                   },
+                   {
+                       "ID":  "477",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:PREPARATION",
+                       "NAME":  "Предварительный расчёт",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#7ecb9c",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#7ecb9c"
+                                 }
+                   },
+                   {
+                       "ID":  "503",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:PREPARATION",
+                       "NAME":  "Клиент думает",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#3f8bcd",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#3f8bcd"
+                                 }
+                   },
+                   {
+                       "ID":  "523",
+                       "ENTITY_ID":  "DEAL_STAGE_15",
+                       "STATUS_ID":  "C15:PREPARATION",
+                       "NAME":  "Переговоры",
+                       "NAME_INIT":  "",
+                       "SORT":  "20",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "15",
+                       "COLOR":  "#2fc6f6",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#2fc6f6"
+                                 }
+                   },
+                   {
+                       "ID":  "15",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "WEB",
+                       "NAME":  "Телеграм",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "57",
+                       "ENTITY_ID":  "EMPLOYEES",
+                       "STATUS_ID":  "EMPLOYEES_3",
+                       "NAME":  "250-500",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "65",
+                       "ENTITY_ID":  "CALL_LIST",
+                       "STATUS_ID":  "WRONG_NUMBER",
+                       "NAME":  "Неверный номер",
+                       "NAME_INIT":  "Неверный номер",
+                       "SORT":  "30",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "95",
+                       "ENTITY_ID":  "DEAL_TYPE",
+                       "STATUS_ID":  "GOODS",
+                       "NAME":  "Обмен",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "105",
+                       "ENTITY_ID":  "DEAL_STAGE",
+                       "STATUS_ID":  "PREPAYMENT_INVOICE",
+                       "NAME":  "Cчёт на предоплату",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#55D0E0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#55D0E0"
+                                 }
+                   },
+                   {
+                       "ID":  "121",
+                       "ENTITY_ID":  "DEAL_STATE",
+                       "STATUS_ID":  "COMPLETE",
+                       "NAME":  "Выполнена",
+                       "NAME_INIT":  "Выполнена",
+                       "SORT":  "30",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  null,
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "129",
+                       "ENTITY_ID":  "EVENT_TYPE",
+                       "STATUS_ID":  "MESSAGE",
+                       "NAME":  "Отправлен email",
+                       "NAME_INIT":  "Отправлен email",
+                       "SORT":  "30",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  null,
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "135",
+                       "ENTITY_ID":  "QUOTE_STATUS",
+                       "STATUS_ID":  "APPROVED",
+                       "NAME":  "Принято",
+                       "NAME_INIT":  "Принято",
+                       "SORT":  "30",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7BD500"
+                                 }
+                   },
+                   {
+                       "ID":  "158",
+                       "ENTITY_ID":  "INDUSTRY",
+                       "STATUS_ID":  "3",
+                       "NAME":  "К/З",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "226",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:PREPAYMENT_INVOICE",
+                       "NAME":  "Принятие решения",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#55d0e0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#55d0e0"
+                                 }
+                   },
+                   {
+                       "ID":  "254",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "3",
+                       "NAME":  "Закрытые города",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "264",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "5",
+                       "NAME":  "Закрытые города",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "276",
+                       "ENTITY_ID":  "SMART_INVOICE_STAGE_2",
+                       "STATUS_ID":  "DT31_2:P",
+                       "NAME":  "Оплачен",
+                       "NAME_INIT":  "Оплачен",
+                       "SORT":  "30",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "286",
+                       "ENTITY_ID":  "SMART_DOCUMENT_STAGE_4",
+                       "STATUS_ID":  "DT36_4:SENT",
+                       "NAME":  "Отправлен",
+                       "NAME_INIT":  "Отправлен",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#00D3E2",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "320",
+                       "ENTITY_ID":  "DYNAMIC_187_STAGE_12",
+                       "STATUS_ID":  "DT187_12:CLIENT",
+                       "NAME":  "Согласование",
+                       "NAME_INIT":  "Согласование",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "12",
+                       "COLOR":  "#10e5fc",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "330",
+                       "ENTITY_ID":  "DYNAMIC_167_STAGE_14",
+                       "STATUS_ID":  "DT167_14:CLIENT",
+                       "NAME":  "Согласование",
+                       "NAME_INIT":  "Согласование",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "14",
+                       "COLOR":  "#10e5fc",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "340",
+                       "ENTITY_ID":  "DYNAMIC_184_STAGE_16",
+                       "STATUS_ID":  "DT184_16:CLIENT",
+                       "NAME":  "Согласование",
+                       "NAME_INIT":  "Согласование",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "16",
+                       "COLOR":  "#10e5fc",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "350",
+                       "ENTITY_ID":  "DYNAMIC_188_STAGE_18",
+                       "STATUS_ID":  "DT188_18:CLIENT",
+                       "NAME":  "Согласование",
+                       "NAME_INIT":  "Согласование",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "18",
+                       "COLOR":  "#10e5fc",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "360",
+                       "ENTITY_ID":  "DYNAMIC_158_STAGE_20",
+                       "STATUS_ID":  "DT158_20:CLIENT",
+                       "NAME":  "Согласование",
+                       "NAME_INIT":  "Согласование",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "20",
+                       "COLOR":  "#10e5fc",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "370",
+                       "ENTITY_ID":  "DYNAMIC_171_STAGE_22",
+                       "STATUS_ID":  "DT171_22:CLIENT",
+                       "NAME":  "Согласование",
+                       "NAME_INIT":  "Согласование",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "22",
+                       "COLOR":  "#10e5fc",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "380",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_24",
+                       "STATUS_ID":  "DT39_24:SIGNING",
+                       "NAME":  "Подписание",
+                       "NAME_INIT":  "Подписание",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "24",
+                       "COLOR":  "#00D3E2",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "398",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_26",
+                       "STATUS_ID":  "DT39_26:EMPLOYEE_SIGNING",
+                       "NAME":  "Подписание",
+                       "NAME_INIT":  "Подписание",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "26",
+                       "COLOR":  "#00D3E2",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "432",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "6",
+                       "NAME":  "Передано дилеру",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#bd8bc0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#bd8bc0"
+                                 }
+                   },
+                   {
+                       "ID":  "456",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:UC_KV38RP",
+                       "NAME":  "На согласовании",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#75d900",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#75d900"
+                                 }
+                   },
+                   {
+                       "ID":  "472",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:UC_BCP4CM",
+                       "NAME":  "Отложил покупку",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#00c4fb",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#00c4fb"
+                                 }
+                   },
+                   {
+                       "ID":  "479",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:PREPAYMENT_INVOIC",
+                       "NAME":  "Наработка",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#abd46c",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#abd46c"
+                                 }
+                   },
+                   {
+                       "ID":  "505",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:PREPAYMENT_INVOIC",
+                       "NAME":  "Оплата получена",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#e7d35d",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#e7d35d"
+                                 }
+                   },
+                   {
+                       "ID":  "525",
+                       "ENTITY_ID":  "DEAL_STAGE_15",
+                       "STATUS_ID":  "C15:PREPAYMENT_INVOIC",
+                       "NAME":  "Договор",
+                       "NAME_INIT":  "",
+                       "SORT":  "30",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "15",
+                       "COLOR":  "#55d0e0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#55d0e0"
+                                 }
+                   },
+                   {
+                       "ID":  "7",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "CONVERTED",
+                       "NAME":  "Качественный лид",
+                       "NAME_INIT":  "Качественный лид",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7BD500"
+                                 }
+                   },
+                   {
+                       "ID":  "17",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "ADVERTISING",
+                       "NAME":  "Вконтакте",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "39",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "PARTNER",
+                       "NAME":  "Потенциальные",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "59",
+                       "ENTITY_ID":  "EMPLOYEES",
+                       "STATUS_ID":  "EMPLOYEES_4",
+                       "NAME":  "более 500",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "67",
+                       "ENTITY_ID":  "CALL_LIST",
+                       "STATUS_ID":  "STOP_CALLING",
+                       "NAME":  "Больше не звонить",
+                       "NAME_INIT":  "Больше не звонить",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "97",
+                       "ENTITY_ID":  "DEAL_TYPE",
+                       "STATUS_ID":  "SERVICES",
+                       "NAME":  "Продажа услуги",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "107",
+                       "ENTITY_ID":  "DEAL_STAGE",
+                       "STATUS_ID":  "EXECUTING",
+                       "NAME":  "В работе",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#47E4C2",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#47E4C2"
+                                 }
+                   },
+                   {
+                       "ID":  "123",
+                       "ENTITY_ID":  "DEAL_STATE",
+                       "STATUS_ID":  "CANCELED",
+                       "NAME":  "Отменена",
+                       "NAME_INIT":  "Отменена",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  null,
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "137",
+                       "ENTITY_ID":  "QUOTE_STATUS",
+                       "STATUS_ID":  "DECLAINED",
+                       "NAME":  "Отклонено",
+                       "NAME_INIT":  "Отклонено",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#FF5752"
+                                 }
+                   },
+                   {
+                       "ID":  "160",
+                       "ENTITY_ID":  "INDUSTRY",
+                       "STATUS_ID":  "4",
+                       "NAME":  "М/З",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "198",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:FINAL_INVOICE",
+                       "NAME":  "Договор заключен",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#ffa900",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#ffa900"
+                                 }
+                   },
+                   {
+                       "ID":  "228",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:EXECUTING",
+                       "NAME":  "Гарантийный случай",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#47e4c2",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#47e4c2"
+                                 }
+                   },
+                   {
+                       "ID":  "256",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "4",
+                       "NAME":  "Потенциальные",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "278",
+                       "ENTITY_ID":  "SMART_INVOICE_STAGE_2",
+                       "STATUS_ID":  "DT31_2:D",
+                       "NAME":  "Не оплачен",
+                       "NAME_INIT":  "Не оплачен",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "294",
+                       "ENTITY_ID":  "SMART_DOCUMENT_STAGE_4",
+                       "STATUS_ID":  "DT36_4:SEMISIGNED",
+                       "NAME":  "Частично подписан",
+                       "NAME_INIT":  "Частично подписан",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#FEA300",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "322",
+                       "ENTITY_ID":  "DYNAMIC_187_STAGE_12",
+                       "STATUS_ID":  "DT187_12:SUCCESS",
+                       "NAME":  "Успех",
+                       "NAME_INIT":  "Успех",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "12",
+                       "COLOR":  "#00ff00",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "332",
+                       "ENTITY_ID":  "DYNAMIC_167_STAGE_14",
+                       "STATUS_ID":  "DT167_14:SUCCESS",
+                       "NAME":  "Успех",
+                       "NAME_INIT":  "Успех",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "14",
+                       "COLOR":  "#00ff00",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "342",
+                       "ENTITY_ID":  "DYNAMIC_184_STAGE_16",
+                       "STATUS_ID":  "DT184_16:SUCCESS",
+                       "NAME":  "Успех",
+                       "NAME_INIT":  "Успех",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "16",
+                       "COLOR":  "#00ff00",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "352",
+                       "ENTITY_ID":  "DYNAMIC_188_STAGE_18",
+                       "STATUS_ID":  "DT188_18:SUCCESS",
+                       "NAME":  "Успех",
+                       "NAME_INIT":  "Успех",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "18",
+                       "COLOR":  "#00ff00",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "362",
+                       "ENTITY_ID":  "DYNAMIC_158_STAGE_20",
+                       "STATUS_ID":  "DT158_20:SUCCESS",
+                       "NAME":  "Успех",
+                       "NAME_INIT":  "Успех",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "20",
+                       "COLOR":  "#00ff00",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "372",
+                       "ENTITY_ID":  "DYNAMIC_171_STAGE_22",
+                       "STATUS_ID":  "DT171_22:SUCCESS",
+                       "NAME":  "Успех",
+                       "NAME_INIT":  "Успех",
+                       "SORT":  "40",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "22",
+                       "COLOR":  "#00ff00",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "382",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_24",
+                       "STATUS_ID":  "DT39_24:COMPLETED",
+                       "NAME":  "Результат",
+                       "NAME_INIT":  "Результат",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "24",
+                       "COLOR":  "#FEA300",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "400",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_26",
+                       "STATUS_ID":  "DT39_26:EMPLOYEE_COMPLETED",
+                       "NAME":  "Результат",
+                       "NAME_INIT":  "Результат",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "26",
+                       "COLOR":  "#FEA300",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "414",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:PREPAYMENT_INVOICE",
+                       "NAME":  "Заказ / Cчёт на предоплату",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#55d0e0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#55d0e0"
+                                 }
+                   },
+                   {
+                       "ID":  "481",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:EXECUTING",
+                       "NAME":  "Создание заказа",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#eec200",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#eec200"
+                                 }
+                   },
+                   {
+                       "ID":  "507",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:EXECUTING",
+                       "NAME":  "Принят в производство",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#f3e27c",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#f3e27c"
+                                 }
+                   },
+                   {
+                       "ID":  "527",
+                       "ENTITY_ID":  "DEAL_STAGE_15",
+                       "STATUS_ID":  "C15:EXECUTING",
+                       "NAME":  "Первая отгрузка",
+                       "NAME_INIT":  "",
+                       "SORT":  "40",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "15",
+                       "COLOR":  "#47e4c2",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#47e4c2"
+                                 }
+                   },
+                   {
+                       "ID":  "9",
+                       "ENTITY_ID":  "STATUS",
+                       "STATUS_ID":  "JUNK",
+                       "NAME":  "Некачественный лид",
+                       "NAME_INIT":  "Некачественный лид",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#FF5752"
+                                 }
+                   },
+                   {
+                       "ID":  "25",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "WEBFORM",
+                       "NAME":  "Instagram",
+                       "NAME_INIT":  "CRM-форма",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "89",
+                       "ENTITY_ID":  "INDUSTRY",
+                       "STATUS_ID":  "OTHER",
+                       "NAME":  "Другое",
+                       "NAME_INIT":  "Другое",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "99",
+                       "ENTITY_ID":  "DEAL_TYPE",
+                       "STATUS_ID":  "SERVICE",
+                       "NAME":  "Сервисное обслуживание",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "109",
+                       "ENTITY_ID":  "DEAL_STAGE",
+                       "STATUS_ID":  "FINAL_INVOICE",
+                       "NAME":  "Отгружено",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#ffa900",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#ffa900"
+                                 }
+                   },
+                   {
+                       "ID":  "139",
+                       "ENTITY_ID":  "QUOTE_STATUS",
+                       "STATUS_ID":  "APOLOGY",
+                       "NAME":  "Анализ причины отклонения",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "apology",
+                                     "COLOR":  "#FF5752"
+                                 }
+                   },
+                   {
+                       "ID":  "164",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "1",
+                       "NAME":  "Интернет магазин",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "166",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "2",
+                       "NAME":  "Интернет магазин",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "230",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:FINAL_INVOICE",
+                       "NAME":  "Не гарантийный случай",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#ffa900",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#ffa900"
+                                 }
+                   },
+                   {
+                       "ID":  "238",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:1",
+                       "NAME":  "Получен заказ / Счёт",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#00c4fb",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#00c4fb"
+                                 }
+                   },
+                   {
+                       "ID":  "288",
+                       "ENTITY_ID":  "SMART_DOCUMENT_STAGE_4",
+                       "STATUS_ID":  "DT36_4:SIGNED",
+                       "NAME":  "Полностью подписан",
+                       "NAME_INIT":  "Полностью подписан",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#47E4C2",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "324",
+                       "ENTITY_ID":  "DYNAMIC_187_STAGE_12",
+                       "STATUS_ID":  "DT187_12:FAIL",
+                       "NAME":  "Провал",
+                       "NAME_INIT":  "Провал",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "12",
+                       "COLOR":  "#ff0000",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "334",
+                       "ENTITY_ID":  "DYNAMIC_167_STAGE_14",
+                       "STATUS_ID":  "DT167_14:FAIL",
+                       "NAME":  "Провал",
+                       "NAME_INIT":  "Провал",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "14",
+                       "COLOR":  "#ff0000",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "344",
+                       "ENTITY_ID":  "DYNAMIC_184_STAGE_16",
+                       "STATUS_ID":  "DT184_16:FAIL",
+                       "NAME":  "Провал",
+                       "NAME_INIT":  "Провал",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "16",
+                       "COLOR":  "#ff0000",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "354",
+                       "ENTITY_ID":  "DYNAMIC_188_STAGE_18",
+                       "STATUS_ID":  "DT188_18:FAIL",
+                       "NAME":  "Провал",
+                       "NAME_INIT":  "Провал",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "18",
+                       "COLOR":  "#ff0000",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "364",
+                       "ENTITY_ID":  "DYNAMIC_158_STAGE_20",
+                       "STATUS_ID":  "DT158_20:FAIL",
+                       "NAME":  "Провал",
+                       "NAME_INIT":  "Провал",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "20",
+                       "COLOR":  "#ff0000",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "374",
+                       "ENTITY_ID":  "DYNAMIC_171_STAGE_22",
+                       "STATUS_ID":  "DT171_22:FAIL",
+                       "NAME":  "Провал",
+                       "NAME_INIT":  "Провал",
+                       "SORT":  "50",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "22",
+                       "COLOR":  "#ff0000",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "384",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_24",
+                       "STATUS_ID":  "DT39_24:ARCHIVE",
+                       "NAME":  "В архиве",
+                       "NAME_INIT":  "В архиве",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "24",
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "402",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_26",
+                       "STATUS_ID":  "DT39_26:ARCHIVE",
+                       "NAME":  "В архиве",
+                       "NAME_INIT":  "В архиве",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "26",
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "416",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:EXECUTING",
+                       "NAME":  "Отгрузка",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#47e4c2",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#47e4c2"
+                                 }
+                   },
+                   {
+                       "ID":  "483",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:FINAL_INVOICE",
+                       "NAME":  "Оплата получена",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#fff300",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#fff300"
+                                 }
+                   },
+                   {
+                       "ID":  "509",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:FINAL_INVOICE",
+                       "NAME":  "В производстве",
+                       "NAME_INIT":  "",
+                       "SORT":  "50",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#c5e099",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#c5e099"
+                                 }
+                   },
+                   {
+                       "ID":  "491",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:UC_H01KOY",
+                       "NAME":  "Принят в производство",
+                       "NAME_INIT":  "",
+                       "SORT":  "51",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#887fc0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#887fc0"
+                                 }
+                   },
+                   {
+                       "ID":  "517",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:UC_5MXR4H",
+                       "NAME":  "Готов к отгрузке",
+                       "NAME_INIT":  "",
+                       "SORT":  "51",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#abd46c",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#abd46c"
+                                 }
+                   },
+                   {
+                       "ID":  "493",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:UC_3G46YI",
+                       "NAME":  "В производстве",
+                       "NAME_INIT":  "",
+                       "SORT":  "52",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#865daa",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#865daa"
+                                 }
+                   },
+                   {
+                       "ID":  "519",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:UC_WDDU8C",
+                       "NAME":  "Статус доставки",
+                       "NAME_INIT":  "",
+                       "SORT":  "52",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#00736a",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#00736a"
+                                 }
+                   },
+                   {
+                       "ID":  "495",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:UC_4WLFRK",
+                       "NAME":  "Готов к отгрузке",
+                       "NAME_INIT":  "",
+                       "SORT":  "53",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#f6989c",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#f6989c"
+                                 }
+                   },
+                   {
+                       "ID":  "497",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:UC_QX40B6",
+                       "NAME":  "Статус доставки",
+                       "NAME_INIT":  "",
+                       "SORT":  "54",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#5471b9",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#5471b9"
+                                 }
+                   },
+                   {
+                       "ID":  "499",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:UC_FYDW83",
+                       "NAME":  "Отложено",
+                       "NAME_INIT":  "",
+                       "SORT":  "55",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#a1a6ac",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#a1a6ac"
+                                 }
+                   },
+                   {
+                       "ID":  "23",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "TRADE_SHOW",
+                       "NAME":  "Электронная почта",
+                       "NAME_INIT":  "",
+                       "SORT":  "60",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "111",
+                       "ENTITY_ID":  "DEAL_STAGE",
+                       "STATUS_ID":  "WON",
+                       "NAME":  "Сделка успешна",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "60",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7BD500"
+                                 }
+                   },
+                   {
+                       "ID":  "240",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:2",
+                       "NAME":  "Оплата получена",
+                       "NAME_INIT":  "",
+                       "SORT":  "60",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#47d1e2",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#47d1e2"
+                                 }
+                   },
+                   {
+                       "ID":  "246",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:1",
+                       "NAME":  "Выставление счёта",
+                       "NAME_INIT":  "",
+                       "SORT":  "60",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#00c4fb",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#00c4fb"
+                                 }
+                   },
+                   {
+                       "ID":  "258",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "5",
+                       "NAME":  "Корпоративные",
+                       "NAME_INIT":  "",
+                       "SORT":  "60",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "266",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "6",
+                       "NAME":  "Корпоративные",
+                       "NAME_INIT":  "",
+                       "SORT":  "60",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "296",
+                       "ENTITY_ID":  "SMART_DOCUMENT_STAGE_4",
+                       "STATUS_ID":  "DT36_4:ARCHIVE",
+                       "NAME":  "В архив",
+                       "NAME_INIT":  "В архив",
+                       "SORT":  "60",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "386",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_24",
+                       "STATUS_ID":  "DT39_24:FAILURE",
+                       "NAME":  "Не подписано",
+                       "NAME_INIT":  "Не подписано",
+                       "SORT":  "60",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "24",
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "404",
+                       "ENTITY_ID":  "SMART_B2E_DOC_STAGE_26",
+                       "STATUS_ID":  "DT39_26:FAILURE",
+                       "NAME":  "Не подписано",
+                       "NAME_INIT":  "Не подписано",
+                       "SORT":  "60",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "26",
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "420",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:WON",
+                       "NAME":  "Сделка успешна",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "60",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7BD500"
+                                 }
+                   },
+                   {
+                       "ID":  "485",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:WON",
+                       "NAME":  "Завершен",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "60",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#7bd500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7bd500"
+                                 }
+                   },
+                   {
+                       "ID":  "511",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:WON",
+                       "NAME":  "Завершен",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "60",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#7bd500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7bd500"
+                                 }
+                   },
+                   {
+                       "ID":  "531",
+                       "ENTITY_ID":  "DEAL_STAGE_15",
+                       "STATUS_ID":  "C15:WON",
+                       "NAME":  "Успешно",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "60",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "15",
+                       "COLOR":  "#7bd500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7bd500"
+                                 }
+                   },
+                   {
+                       "ID":  "29",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "RC_GENERATOR",
+                       "NAME":  "Сайт",
+                       "NAME_INIT":  "Генератор продаж",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "113",
+                       "ENTITY_ID":  "DEAL_STAGE",
+                       "STATUS_ID":  "LOSE",
+                       "NAME":  "Сделка провалена",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#FF5752"
+                                 }
+                   },
+                   {
+                       "ID":  "200",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:WON",
+                       "NAME":  "Сделка успешна",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#7bd500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7bd500"
+                                 }
+                   },
+                   {
+                       "ID":  "232",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:WON",
+                       "NAME":  "Решено",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#7bd500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7bd500"
+                                 }
+                   },
+                   {
+                       "ID":  "290",
+                       "ENTITY_ID":  "SMART_DOCUMENT_STAGE_4",
+                       "STATUS_ID":  "DT36_4:NOTSIGNED",
+                       "NAME":  "Не подписано",
+                       "NAME_INIT":  "Не подписано",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "422",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:LOSE",
+                       "NAME":  "Сделка провалена",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "428",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "8",
+                       "NAME":  "Маркетплейс",
+                       "NAME_INIT":  "",
+                       "SORT":  "70",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "430",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "7",
+                       "NAME":  "Маркетплейс",
+                       "NAME_INIT":  "",
+                       "SORT":  "70",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "487",
+                       "ENTITY_ID":  "DEAL_STAGE_11",
+                       "STATUS_ID":  "C11:LOSE",
+                       "NAME":  "Отмена",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "11",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "513",
+                       "ENTITY_ID":  "DEAL_STAGE_13",
+                       "STATUS_ID":  "C13:LOSE",
+                       "NAME":  "Отмена",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "13",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "533",
+                       "ENTITY_ID":  "DEAL_STAGE_15",
+                       "STATUS_ID":  "C15:LOSE",
+                       "NAME":  "Отмена",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "70",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "15",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "35",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "CLIENT",
+                       "NAME":  "Частный покупатель",
+                       "NAME_INIT":  "",
+                       "SORT":  "80",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "115",
+                       "ENTITY_ID":  "DEAL_STAGE",
+                       "STATUS_ID":  "APOLOGY",
+                       "NAME":  "Анализ причины провала",
+                       "NAME_INIT":  "",
+                       "SORT":  "80",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "apology",
+                                     "COLOR":  "#FF5752"
+                                 }
+                   },
+                   {
+                       "ID":  "202",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:LOSE",
+                       "NAME":  "Сделка провалена",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "80",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "234",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:LOSE",
+                       "NAME":  "Отказано",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "80",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "260",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "6",
+                       "NAME":  "Частный покупатель",
+                       "NAME_INIT":  "",
+                       "SORT":  "80",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "426",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:UC_EZ2541",
+                       "NAME":  "Возврат",
+                       "NAME_INIT":  "",
+                       "SORT":  "80",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#ff5b55",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "apology",
+                                     "COLOR":  "#ff5b55"
+                                 }
+                   },
+                   {
+                       "ID":  "474",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "BOOKING",
+                       "NAME":  "Рекомендация",
+                       "NAME_INIT":  "Онлайн-запись",
+                       "SORT":  "80",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "27",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "CALLBACK",
+                       "NAME":  "Другое",
+                       "NAME_INIT":  "Обратный звонок",
+                       "SORT":  "90",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "37",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "SUPPLIER",
+                       "NAME":  "Поставщик",
+                       "NAME_INIT":  "",
+                       "SORT":  "90",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "45",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "SUPPLIER",
+                       "NAME":  "Поставщик",
+                       "NAME_INIT":  "",
+                       "SORT":  "90",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "236",
+                       "ENTITY_ID":  "DEAL_STAGE_6",
+                       "STATUS_ID":  "C6:APOLOGY",
+                       "NAME":  "Анализ причины отказа",
+                       "NAME_INIT":  "",
+                       "SORT":  "90",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "6",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "apology",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "408",
+                       "ENTITY_ID":  "DEAL_STAGE_2",
+                       "STATUS_ID":  "C2:UC_O5WUI4",
+                       "NAME":  "Анализ причины провала",
+                       "NAME_INIT":  "",
+                       "SORT":  "90",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "2",
+                       "COLOR":  "#ff5b55",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "apology",
+                                     "COLOR":  "#ff5b55"
+                                 }
+                   },
+                   {
+                       "ID":  "424",
+                       "ENTITY_ID":  "DEAL_STAGE_8",
+                       "STATUS_ID":  "C8:APOLOGY",
+                       "NAME":  "Анализ причины отказа",
+                       "NAME_INIT":  "",
+                       "SORT":  "90",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "8",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "apology",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "47",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "COMPETITOR",
+                       "NAME":  "Конкурент",
+                       "NAME_INIT":  "",
+                       "SORT":  "100",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "144",
+                       "ENTITY_ID":  "INVOICE_STATUS",
+                       "STATUS_ID":  "N",
+                       "NAME":  "Новый",
+                       "NAME_INIT":  "Новый",
+                       "SORT":  "100",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#39A8EF",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "206",
+                       "ENTITY_ID":  "DEAL_STAGE_4",
+                       "STATUS_ID":  "C4:NEW",
+                       "NAME":  "Предложение / Новое",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "100",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#39a8ef",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39a8ef"
+                                 }
+                   },
+                   {
+                       "ID":  "268",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "7",
+                       "NAME":  "Конкурент",
+                       "NAME_INIT":  "",
+                       "SORT":  "100",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  ""
+                   },
+                   {
+                       "ID":  "436",
+                       "ENTITY_ID":  "DEAL_STAGE_10",
+                       "STATUS_ID":  "C10:NEW",
+                       "NAME":  "Первичный контакт / Анкета",
+                       "NAME_INIT":  "Новая",
+                       "SORT":  "100",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "10",
+                       "COLOR":  "#39a8ef",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#39a8ef"
+                                 }
+                   },
+                   {
+                       "ID":  "470",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "UC_GWCFEE",
+                       "NAME":  "Дизайнеры",
+                       "NAME_INIT":  "",
+                       "SORT":  "100",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "31",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "STORE",
+                       "NAME":  "Интернет-магазин",
+                       "NAME_INIT":  "Интернет-магазин",
+                       "SORT":  "110",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "41",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "OTHER",
+                       "NAME":  "Другое",
+                       "NAME_INIT":  "",
+                       "SORT":  "110",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "51",
+                       "ENTITY_ID":  "COMPANY_TYPE",
+                       "STATUS_ID":  "OTHER",
+                       "NAME":  "Другое",
+                       "NAME_INIT":  "",
+                       "SORT":  "110",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "150",
+                       "ENTITY_ID":  "INVOICE_STATUS",
+                       "STATUS_ID":  "S",
+                       "NAME":  "Отправлен клиенту",
+                       "NAME_INIT":  "",
+                       "SORT":  "110",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#2FC6F6",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "148",
+                       "ENTITY_ID":  "INVOICE_STATUS",
+                       "STATUS_ID":  "P",
+                       "NAME":  "Оплачен",
+                       "NAME_INIT":  "Оплачен",
+                       "SORT":  "120",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#7BD500",
+                       "SEMANTICS":  "S"
+                   },
+                   {
+                       "ID":  "182",
+                       "ENTITY_ID":  "CONTACT_TYPE",
+                       "STATUS_ID":  "3",
+                       "NAME":  "Транспорт",
+                       "NAME_INIT":  "",
+                       "SORT":  "120",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "280",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "2|FBINSTAGRAMDIRECT",
+                       "NAME":  "Instagram Direct - Открытая линия",
+                       "NAME_INIT":  "",
+                       "SORT":  "120",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "146",
+                       "ENTITY_ID":  "INVOICE_STATUS",
+                       "STATUS_ID":  "D",
+                       "NAME":  "Не оплачен",
+                       "NAME_INIT":  "Не оплачен",
+                       "SORT":  "130",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  null,
+                       "COLOR":  "#FF5752",
+                       "SEMANTICS":  "F"
+                   },
+                   {
+                       "ID":  "310",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "9063788443",
+                       "NAME":  "Билайн АТС 9063788443",
+                       "NAME_INIT":  "",
+                       "SORT":  "130",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "298",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "4|TELEGRAM",
+                       "NAME":  "Telegram - Мессенджеры Оримэкс",
+                       "NAME_INIT":  "",
+                       "SORT":  "140",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "460",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "2|VK",
+                       "NAME":  "ВКонтакте - INSTAGRAM ОРИМЭКС",
+                       "NAME_INIT":  "",
+                       "SORT":  "150",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "462",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "2|WZ_WHATSAPP_C0A7E5EDEF8CF98595B1DCD6A5A1B7D6C",
+                       "NAME":  "WAZZUP: WhatsApp - INSTAGRAM ОРИМЭКС",
+                       "NAME_INIT":  "",
+                       "SORT":  "160",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "464",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "24|WZ_WHATSAPP_C0A7E5EDEF8CF98595B1DCD6A5A1B7D6C",
+                       "NAME":  "WAZZUP: WhatsApp - WAZZAPP whatsapp",
+                       "NAME_INIT":  "",
+                       "SORT":  "170",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "466",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "22|VK",
+                       "NAME":  "ВКонтакте - ВКонтакте линия",
+                       "NAME_INIT":  "",
+                       "SORT":  "180",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "300",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "4|VIBER",
+                       "NAME":  "Viber - Мессенджеры Оримэкс",
+                       "NAME_INIT":  "",
+                       "SORT":  "190",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "210",
+                       "ENTITY_ID":  "DEAL_STAGE_4",
+                       "STATUS_ID":  "C4:PREPAYMENT_INVOICE",
+                       "NAME":  "Получен заказ / Cчёт",
+                       "NAME_INIT":  "",
+                       "SORT":  "200",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#55d0e0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#55d0e0"
+                                 }
+                   },
+                   {
+                       "ID":  "302",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "4|OLCHAT_WA_CONNECTOR_2",
+                       "NAME":  "[OLChat] WhatsApp - Мессенджеры Оримэкс",
+                       "NAME_INIT":  "",
+                       "SORT":  "200",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "440",
+                       "ENTITY_ID":  "DEAL_STAGE_10",
+                       "STATUS_ID":  "C10:PREPAYMENT_INVOIC",
+                       "NAME":  "КП",
+                       "NAME_INIT":  "",
+                       "SORT":  "200",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "10",
+                       "COLOR":  "#55d0e0",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#55d0e0"
+                                 }
+                   },
+                   {
+                       "ID":  "304",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "6|OLCHAT_WA_CONNECTOR_2",
+                       "NAME":  "[OLChat] WhatsApp - Ольга Дробина",
+                       "NAME_INIT":  "",
+                       "SORT":  "210",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "306",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "8|OLCHAT_WA_CONNECTOR_2",
+                       "NAME":  "[OLChat] WhatsApp - Андрей Торопкин",
+                       "NAME_INIT":  "",
+                       "SORT":  "220",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "308",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "10|OLCHAT_WA_CONNECTOR_2",
+                       "NAME":  "[OLChat] WhatsApp - Елизавета Пивкина",
+                       "NAME_INIT":  "",
+                       "SORT":  "230",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "312",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "18|OLCHAT_WA_CONNECTOR_2",
+                       "NAME":  "[OLChat] WhatsApp - Сергей Цабин",
+                       "NAME_INIT":  "",
+                       "SORT":  "240",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "314",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "20|OLCHAT_WA_CONNECTOR_2",
+                       "NAME":  "[OLChat] WhatsApp - Арапова Ольга",
+                       "NAME_INIT":  "",
+                       "SORT":  "250",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "458",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "WZa410f765-598d-4478-b549-b25ab5492c57",
+                       "NAME":  "Whatsapp 79170055050",
+                       "NAME_INIT":  "",
+                       "SORT":  "260",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "468",
+                       "ENTITY_ID":  "SOURCE",
+                       "STATUS_ID":  "REPEAT_SALE",
+                       "NAME":  "Повторные продажи",
+                       "NAME_INIT":  "Повторные продажи",
+                       "SORT":  "270",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "0",
+                       "COLOR":  "#",
+                       "SEMANTICS":  null
+                   },
+                   {
+                       "ID":  "212",
+                       "ENTITY_ID":  "DEAL_STAGE_4",
+                       "STATUS_ID":  "C4:EXECUTING",
+                       "NAME":  "Оплата получена",
+                       "NAME_INIT":  "",
+                       "SORT":  "300",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#47e4c2",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#47e4c2"
+                                 }
+                   },
+                   {
+                       "ID":  "214",
+                       "ENTITY_ID":  "DEAL_STAGE_4",
+                       "STATUS_ID":  "C4:FINAL_INVOICE",
+                       "NAME":  "Заказ готов / Отгружено",
+                       "NAME_INIT":  "",
+                       "SORT":  "400",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#ffa900",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#ffa900"
+                                 }
+                   },
+                   {
+                       "ID":  "444",
+                       "ENTITY_ID":  "DEAL_STAGE_10",
+                       "STATUS_ID":  "C10:FINAL_INVOICE",
+                       "NAME":  "Договор заключен",
+                       "NAME_INIT":  "",
+                       "SORT":  "400",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "10",
+                       "COLOR":  "#ffa900",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#ffa900"
+                                 }
+                   },
+                   {
+                       "ID":  "452",
+                       "ENTITY_ID":  "DEAL_STAGE_10",
+                       "STATUS_ID":  "C10:UC_5OV8KC",
+                       "NAME":  "Получен заказ / Счёт",
+                       "NAME_INIT":  "",
+                       "SORT":  "401",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "10",
+                       "COLOR":  "#00bef6",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#00bef6"
+                                 }
+                   },
+                   {
+                       "ID":  "454",
+                       "ENTITY_ID":  "DEAL_STAGE_10",
+                       "STATUS_ID":  "C10:UC_XVET3C",
+                       "NAME":  "Оплата получена",
+                       "NAME_INIT":  "",
+                       "SORT":  "402",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "10",
+                       "COLOR":  "#48dfdf",
+                       "SEMANTICS":  null,
+                       "EXTRA":  {
+                                     "SEMANTICS":  "process",
+                                     "COLOR":  "#48dfdf"
+                                 }
+                   },
+                   {
+                       "ID":  "216",
+                       "ENTITY_ID":  "DEAL_STAGE_4",
+                       "STATUS_ID":  "C4:WON",
+                       "NAME":  "Сделка успешна",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "500",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#7bd500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7bd500"
+                                 }
+                   },
+                   {
+                       "ID":  "446",
+                       "ENTITY_ID":  "DEAL_STAGE_10",
+                       "STATUS_ID":  "C10:WON",
+                       "NAME":  "Сделка успешна",
+                       "NAME_INIT":  "Сделка успешна",
+                       "SORT":  "500",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "10",
+                       "COLOR":  "#7bd500",
+                       "SEMANTICS":  "S",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "success",
+                                     "COLOR":  "#7bd500"
+                                 }
+                   },
+                   {
+                       "ID":  "218",
+                       "ENTITY_ID":  "DEAL_STAGE_4",
+                       "STATUS_ID":  "C4:LOSE",
+                       "NAME":  "Сделка провалена",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "600",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "448",
+                       "ENTITY_ID":  "DEAL_STAGE_10",
+                       "STATUS_ID":  "C10:LOSE",
+                       "NAME":  "Сделка провалена",
+                       "NAME_INIT":  "Сделка провалена",
+                       "SORT":  "600",
+                       "SYSTEM":  "Y",
+                       "CATEGORY_ID":  "10",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "failure",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "220",
+                       "ENTITY_ID":  "DEAL_STAGE_4",
+                       "STATUS_ID":  "C4:APOLOGY",
+                       "NAME":  "Анализ причины провала",
+                       "NAME_INIT":  "",
+                       "SORT":  "700",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "4",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "apology",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   },
+                   {
+                       "ID":  "450",
+                       "ENTITY_ID":  "DEAL_STAGE_10",
+                       "STATUS_ID":  "C10:APOLOGY",
+                       "NAME":  "Анализ причины провала",
+                       "NAME_INIT":  "",
+                       "SORT":  "700",
+                       "SYSTEM":  "N",
+                       "CATEGORY_ID":  "10",
+                       "COLOR":  "#ff5752",
+                       "SEMANTICS":  "F",
+                       "EXTRA":  {
+                                     "SEMANTICS":  "apology",
+                                     "COLOR":  "#ff5752"
+                                 }
+                   }
+               ],
+    "total":  222,
+    "time":  {
+                 "start":  1763905405,
+                 "finish":  1763905405.876012,
+                 "duration":  0.8760120868682861,
+                 "processing":  0,
+                 "date_start":  "2025-11-23T16:43:25+03:00",
+                 "date_finish":  "2025-11-23T16:43:25+03:00",
+                 "operating_reset_at":  1763906005,
+                 "operating":  0
+             }
+}

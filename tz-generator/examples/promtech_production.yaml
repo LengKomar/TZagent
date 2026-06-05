@@ -1,0 +1,96 @@
+# Пример BPMN: процесс "Производство"
+# Воссоздан по образцу "Промтехнология 2 ТЗ версия 3.pdf"
+
+bpmn_process:
+  title: "Производство"
+  lanes:
+    - id: lane_new
+      name: "Новые задания"
+      elements:
+        - id: start1
+          type: start
+        - id: task_receive
+          type: task
+          name: "Ответственный сотрудник получает задание"
+        - id: gw_ok
+          type: gateway_x
+          name: "Есть замечания?"
+
+    - id: lane_input
+      name: "Входной контроль"
+      elements:
+        - id: task_check_docs
+          type: task
+          name: "Проверить документы и комплектность"
+        - id: task_protocol
+          type: task
+          name: "Составить протокол замечаний"
+
+    - id: lane_prod
+      name: "Производство"
+      elements:
+        - id: task_plan
+          type: task
+          name: "Запланировать производство"
+        - id: task_make
+          type: task
+          name: "Изготовить изделие"
+        - id: gw_quality
+          type: gateway_x
+          name: "Прошло контроль?"
+        - id: task_fix
+          type: task
+          name: "Устранить дефекты"
+
+    - id: lane_output
+      name: "Комплектация, выходной контроль"
+      elements:
+        - id: task_complete
+          type: task
+          name: "Скомплектовать заказ"
+        - id: task_final_check
+          type: task
+          name: "Выходной контроль качества"
+
+    - id: lane_delivery
+      name: "Доставка"
+      elements:
+        - id: task_ship
+          type: task
+          name: "Отгрузить заказ клиенту"
+        - id: end1
+          type: end
+
+  flows:
+    - from: start1
+      to: task_receive
+    - from: task_receive
+      to: task_check_docs
+    - from: task_check_docs
+      to: gw_ok
+    - from: gw_ok
+      to: task_plan
+      label: "Нет замечаний"
+    - from: gw_ok
+      to: task_protocol
+      label: "Есть замечания"
+    - from: task_protocol
+      to: task_check_docs
+    - from: task_plan
+      to: task_make
+    - from: task_make
+      to: gw_quality
+    - from: gw_quality
+      to: task_fix
+      label: "Не прошло"
+    - from: task_fix
+      to: task_make
+    - from: gw_quality
+      to: task_complete
+      label: "Прошло"
+    - from: task_complete
+      to: task_final_check
+    - from: task_final_check
+      to: task_ship
+    - from: task_ship
+      to: end1

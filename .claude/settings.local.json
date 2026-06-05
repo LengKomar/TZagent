@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:stormbpmn.com)",
+      "WebSearch",
+      "Bash(python -c ' *)",
+      "Bash(npm --version)",
+      "Bash(python -W ignore -c \"import sys; sys.path.insert\\(0,'.'\\); import yaml; from diagrams.bpmn_process import generate_bpmn; data=yaml.safe_load\\(open\\('examples/promtech_production.yaml',encoding='utf-8'\\)\\); xml=generate_bpmn\\(data['bpmn_process']\\); open\\('output/test_process.bpmn','w',encoding='utf-8'\\).write\\(xml\\); print\\('len='+str\\(len\\(xml\\)\\)\\)\")",
+      "Bash(python -W ignore -c \"import sys; sys.path.insert\\(0,'.'\\); import yaml; from diagrams.bpmn_process import generate_bpmn; data=yaml.safe_load\\(open\\('examples/promtech_production.yaml',encoding='utf-8'\\)\\); xml=generate_bpmn\\(data['bpmn_process']\\); open\\('output/test_process.bpmn','w',encoding='utf-8'\\).write\\(xml\\); print\\('OK len='+str\\(len\\(xml\\)\\)\\)\")"
+    ]
+  }
+}

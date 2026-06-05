@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #fff; }
+  #canvas { width: 3200px; height: 2000px; }
+  .bjs-powered-by, a[href="https://bpmn.io"] { display: none !important; }
+</style>
+</head>
+<body>
+<div id="canvas"></div>
+<script src="https://unpkg.com/bpmn-js@17/dist/bpmn-viewer.production.min.js"></script>
+<script>
+(function() {
+  var xml = window.__BPMN_XML__;
+  if (!xml) { window.__RENDER_ERROR__ = 'No BPMN XML'; return; }
+
+  var viewer = new window.BpmnJS({ container: '#canvas' });
+
+  viewer.importXML(xml).then(function() {
+    // Экспортируем SVG через официальный API
+    return viewer.saveSVG();
+  }).then(function(result) {
+    window.__BPMN_SVG__ = result.svg;
+    window.__RENDER_DONE__ = true;
+  }).catch(function(err) {
+    window.__RENDER_ERROR__ = err.message || String(err);
+  });
+})();
+</script>
+</body>
+</html>

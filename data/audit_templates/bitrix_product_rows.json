@@ -1,0 +1,15 @@
+﻿{
+    "result":  [
+
+               ],
+    "time":  {
+                 "start":  1763905445,
+                 "finish":  1763905445.903428,
+                 "duration":  0.9034280776977539,
+                 "processing":  0,
+                 "date_start":  "2025-11-23T16:44:05+03:00",
+                 "date_finish":  "2025-11-23T16:44:05+03:00",
+                 "operating_reset_at":  1763906045,
+                 "operating":  0
+             }
+}

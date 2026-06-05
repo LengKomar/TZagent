@@ -1,0 +1,217 @@
+# ТЗ Оримекс — Лидогенерация интернет-магазина (полное)
+meta:
+  title: "Техническое задание"
+  subtitle: "Настройка лидогенерации интернет-магазина в Bitrix24"
+  company: "ООО «Оримекс»"
+  company_city: "г. Москва"
+  version: "1.0"
+  date: "2026-06-04"
+  contractor: "Интегратор"
+  contractor_slogan: "Автоматизация Bitrix24"
+  portal_url: "orimex.bitrix24.ru"
+  portal_tariff: "Профессиональный"
+  project_manager: "Алексей"
+  contacts:
+    - role: "Руководитель проекта"
+      name: "Алексей"
+
+tasks:
+  - title: "Настройка карточки «Лид»"
+    subtasks:
+      - text: "Добавить UTM-поля: utm_source, utm_medium, utm_campaign, utm_content, utm_term"
+      - text: "Добавить поле «client_id» для интеграции с Яндекс.Метрикой"
+      - text: "Добавить поле «Способ оплаты» (список: Яндекс.Пей / ЮKassa)"
+      - text: "Добавить поле «Тег И.М.» (да/нет) для маркировки лидов интернет-магазина"
+
+  - title: "Настройка воронки лидов интернет-магазина"
+    subtasks:
+      - text: "Создать стадии воронки: Новый → КП отправлено → Ждёт решения → Конвертирован → Отказ"
+      - text: "Настроить источники лидов: форма заказа, входящий звонок, чат, обратный звонок"
+      - text: "Настроить автоматическую передачу UTM-меток из CallTouch в поля лида"
+      - text: "Настроить автоматический переход на стадию «Конвертирован» при поступлении оплаты"
+
+  - title: "Автоматизация конвертации лида в сделку"
+    subtasks:
+      - text: "Робот на стадии «Оплачен»: автоматически создать сделку + контакт из лида"
+      - text: "Наследовать все UTM-поля (utm_source, utm_medium, utm_campaign, utm_content, utm_term) при конвертации лида в сделку"
+      - text: "Поле «Тег И.М.» сохранять в сделке для сквозной аналитики"
+      - text: "Поле «Способ оплаты» передавать в сделку для последующей синхронизации с 1С"
+
+  - title: "Интеграция CallTouch → Bitrix24"
+    subtasks:
+      - text: "Форма заказа (оплаченный): CallTouch → Лид с UTM-метками и источником «Форма/Оплата»"
+      - text: "Форма заказа (неоплаченный): CallTouch → Лид с UTM-метками и источником «Форма»"
+      - text: "Входящий звонок: CallTouch → Лид с utm_source=calltouch, привязка к записи звонка"
+      - text: "Обратный звонок (с 01.05.2026): CallTouch → Лид"
+      - text: "Форма чата: CallTouch → Лид с источником «Чат»"
+      - text: "Форма обратной связи (с мая 2026): CallTouch → Лид"
+
+bpmn_process:
+  title: "Обработка входящего обращения (интернет-магазин)"
+  lanes:
+    - id: lane_site
+      name: "Сайт / CallTouch"
+      elements:
+        - id: ev_start
+          type: start
+        - id: task_capture
+          type: task
+          name: "Обращение через форму / звонок / чат"
+
+    - id: lane_crm
+      name: "Bitrix24 CRM"
+      elements:
+        - id: task_lead_create
+          type: task
+          name: "Создаётся лид с UTM-метками и источником"
+        - id: gw_paid
+          type: gateway_x
+          name: "Заказ оплачен?"
+        - id: task_manual
+          type: task
+          name: "Менеджер обрабатывает лид вручную"
+        - id: task_auto_deal
+          type: task
+          name: "Автоматически создаётся сделка + контакт"
+        - id: task_tag
+          type: task
+          name: "Ставится тег «И.М.» Наследуются UTM-поля"
+
+    - id: lane_manager
+      name: "Менеджер ИМ"
+      elements:
+        - id: task_contact
+          type: task
+          name: "Связаться с клиентом, уточнить детали"
+        - id: gw_result
+          type: gateway_x
+          name: "Результат?"
+        - id: task_win
+          type: task
+          name: "Сделка переводится в «Оформлен заказ»"
+        - id: task_lose
+          type: task
+          name: "Лид/сделка закрывается с причиной"
+        - id: ev_end
+          type: end
+
+  flows:
+    - from: ev_start
+      to: task_capture
+    - from: task_capture
+      to: task_lead_create
+    - from: task_lead_create
+      to: gw_paid
+    - from: gw_paid
+      to: task_auto_deal
+      label: "Да"
+    - from: gw_paid
+      to: task_manual
+      label: "Нет"
+    - from: task_auto_deal
+      to: task_tag
+    - from: task_manual
+      to: task_contact
+    - from: task_tag
+      to: task_contact
+    - from: task_contact
+      to: gw_result
+    - from: gw_result
+      to: task_win
+      label: "Купил"
+    - from: gw_result
+      to: task_lose
+      label: "Отказ"
+    - from: task_win
+      to: ev_end
+    - from: task_lose
+      to: ev_end
+
+data_fields:
+  title: "Поля данных"
+  entities:
+    - name: "Лид (интернет-магазин)"
+      groups:
+        - name: "Основные данные"
+          fields:
+            - name: "Имя клиента"
+              type: "стандартное"
+            - name: "Телефон"
+              type: "стандартное"
+            - name: "E-mail"
+              type: "стандартное"
+            - name: "Источник"
+              type: "стандартное"
+              note: "заполняется автоматически из CallTouch"
+            - name: "Комментарий"
+              type: "стандартное"
+
+        - name: "UTM-метки"
+          fields:
+            - name: "utm_source"
+              type: "строка"
+              note: "источник трафика (google, yandex, vk...)"
+            - name: "utm_medium"
+              type: "строка"
+              note: "тип трафика (cpc, organic, social...)"
+            - name: "utm_campaign"
+              type: "строка"
+              note: "название рекламной кампании"
+            - name: "utm_content"
+              type: "строка"
+              note: "содержание объявления (A/B тест)"
+            - name: "utm_term"
+              type: "строка"
+              note: "ключевое слово"
+            - name: "client_id"
+              type: "строка"
+              note: "ID клиента Яндекс.Метрики / Google Analytics"
+
+        - name: "Дополнительные поля"
+          fields:
+            - name: "Способ оплаты"
+              type: "список"
+              enum_values:
+                - "Яндекс.Пей"
+                - "ЮKassa"
+                - "Не указано"
+            - name: "Тег «И.М.»"
+              type: "да/нет"
+              note: "маркировка лида интернет-магазина"
+
+    - name: "Сделка (интернет-магазин)"
+      groups:
+        - name: "Основные данные"
+          fields:
+            - name: "Клиент"
+              type: "компания, стандартное"
+            - name: "Контакт"
+              type: "стандартное"
+            - name: "Источник"
+              type: "стандартное"
+              note: "наследуется из лида"
+
+        - name: "UTM-метки (наследуются из лида)"
+          fields:
+            - name: "utm_source"
+              type: "строка"
+            - name: "utm_medium"
+              type: "строка"
+            - name: "utm_campaign"
+              type: "строка"
+            - name: "utm_content"
+              type: "строка"
+            - name: "utm_term"
+              type: "строка"
+
+        - name: "Оплата и маркировка"
+          fields:
+            - name: "Способ оплаты"
+              type: "список"
+              note: "наследуется из лида; передаётся в 1С"
+              enum_values:
+                - "Яндекс.Пей"
+                - "ЮKassa"
+            - name: "Тег «И.М.»"
+              type: "да/нет"
+              note: "для сквозной аналитики в розничных отчётах"

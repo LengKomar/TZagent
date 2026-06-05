@@ -1,0 +1,1632 @@
+﻿{
+    "result":  {
+                   "ID":  {
+                              "type":  "integer",
+                              "isRequired":  false,
+                              "isReadOnly":  true,
+                              "isImmutable":  false,
+                              "isMultiple":  false,
+                              "isDynamic":  false,
+                              "title":  "ID"
+                          },
+                   "TITLE":  {
+                                 "type":  "string",
+                                 "isRequired":  false,
+                                 "isReadOnly":  false,
+                                 "isImmutable":  false,
+                                 "isMultiple":  false,
+                                 "isDynamic":  false,
+                                 "title":  "Название лида"
+                             },
+                   "HONORIFIC":  {
+                                     "type":  "crm_status",
+                                     "isRequired":  false,
+                                     "isReadOnly":  false,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "statusType":  "HONORIFIC",
+                                     "title":  "Обращение"
+                                 },
+                   "NAME":  {
+                                "type":  "string",
+                                "isRequired":  false,
+                                "isReadOnly":  false,
+                                "isImmutable":  false,
+                                "isMultiple":  false,
+                                "isDynamic":  false,
+                                "title":  "Имя"
+                            },
+                   "SECOND_NAME":  {
+                                       "type":  "string",
+                                       "isRequired":  false,
+                                       "isReadOnly":  false,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  false,
+                                       "title":  "Отчество"
+                                   },
+                   "LAST_NAME":  {
+                                     "type":  "string",
+                                     "isRequired":  false,
+                                     "isReadOnly":  false,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "title":  "Фамилия"
+                                 },
+                   "BIRTHDATE":  {
+                                     "type":  "date",
+                                     "isRequired":  false,
+                                     "isReadOnly":  false,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "title":  "Дата рождения"
+                                 },
+                   "COMPANY_TITLE":  {
+                                         "type":  "string",
+                                         "isRequired":  false,
+                                         "isReadOnly":  false,
+                                         "isImmutable":  false,
+                                         "isMultiple":  false,
+                                         "isDynamic":  false,
+                                         "title":  "Название компании"
+                                     },
+                   "SOURCE_ID":  {
+                                     "type":  "crm_status",
+                                     "isRequired":  false,
+                                     "isReadOnly":  false,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "statusType":  "SOURCE",
+                                     "title":  "Источник"
+                                 },
+                   "SOURCE_DESCRIPTION":  {
+                                              "type":  "string",
+                                              "isRequired":  false,
+                                              "isReadOnly":  false,
+                                              "isImmutable":  false,
+                                              "isMultiple":  false,
+                                              "isDynamic":  false,
+                                              "title":  "Дополнительно об источнике"
+                                          },
+                   "STATUS_ID":  {
+                                     "type":  "crm_status",
+                                     "isRequired":  false,
+                                     "isReadOnly":  false,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "statusType":  "STATUS",
+                                     "title":  "Стадия"
+                                 },
+                   "STATUS_DESCRIPTION":  {
+                                              "type":  "string",
+                                              "isRequired":  false,
+                                              "isReadOnly":  false,
+                                              "isImmutable":  false,
+                                              "isMultiple":  false,
+                                              "isDynamic":  false,
+                                              "title":  "Дополнительно о стадии"
+                                          },
+                   "STATUS_SEMANTIC_ID":  {
+                                              "type":  "string",
+                                              "isRequired":  false,
+                                              "isReadOnly":  true,
+                                              "isImmutable":  false,
+                                              "isMultiple":  false,
+                                              "isDynamic":  false,
+                                              "title":  "Состояние статуса"
+                                          },
+                   "POST":  {
+                                "type":  "string",
+                                "isRequired":  false,
+                                "isReadOnly":  false,
+                                "isImmutable":  false,
+                                "isMultiple":  false,
+                                "isDynamic":  false,
+                                "title":  "Должность"
+                            },
+                   "ADDRESS":  {
+                                   "type":  "string",
+                                   "isRequired":  false,
+                                   "isReadOnly":  false,
+                                   "isImmutable":  false,
+                                   "isMultiple":  false,
+                                   "isDynamic":  false,
+                                   "title":  "Адрес"
+                               },
+                   "ADDRESS_2":  {
+                                     "type":  "string",
+                                     "isRequired":  false,
+                                     "isReadOnly":  false,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "title":  "Адрес (стр. 2)"
+                                 },
+                   "ADDRESS_CITY":  {
+                                        "type":  "string",
+                                        "isRequired":  false,
+                                        "isReadOnly":  false,
+                                        "isImmutable":  false,
+                                        "isMultiple":  false,
+                                        "isDynamic":  false,
+                                        "title":  "Город"
+                                    },
+                   "ADDRESS_POSTAL_CODE":  {
+                                               "type":  "string",
+                                               "isRequired":  false,
+                                               "isReadOnly":  false,
+                                               "isImmutable":  false,
+                                               "isMultiple":  false,
+                                               "isDynamic":  false,
+                                               "title":  "Почтовый индекс"
+                                           },
+                   "ADDRESS_REGION":  {
+                                          "type":  "string",
+                                          "isRequired":  false,
+                                          "isReadOnly":  false,
+                                          "isImmutable":  false,
+                                          "isMultiple":  false,
+                                          "isDynamic":  false,
+                                          "title":  "Район"
+                                      },
+                   "ADDRESS_PROVINCE":  {
+                                            "type":  "string",
+                                            "isRequired":  false,
+                                            "isReadOnly":  false,
+                                            "isImmutable":  false,
+                                            "isMultiple":  false,
+                                            "isDynamic":  false,
+                                            "title":  "Область"
+                                        },
+                   "ADDRESS_COUNTRY":  {
+                                           "type":  "string",
+                                           "isRequired":  false,
+                                           "isReadOnly":  false,
+                                           "isImmutable":  false,
+                                           "isMultiple":  false,
+                                           "isDynamic":  false,
+                                           "title":  "Страна"
+                                       },
+                   "ADDRESS_COUNTRY_CODE":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  false,
+                                                "title":  "Код страны"
+                                            },
+                   "ADDRESS_LOC_ADDR_ID":  {
+                                               "type":  "integer",
+                                               "isRequired":  false,
+                                               "isReadOnly":  false,
+                                               "isImmutable":  false,
+                                               "isMultiple":  false,
+                                               "isDynamic":  false,
+                                               "title":  "Идентификатор адреса местоположения"
+                                           },
+                   "CURRENCY_ID":  {
+                                       "type":  "crm_currency",
+                                       "isRequired":  false,
+                                       "isReadOnly":  false,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  false,
+                                       "title":  "Валюта"
+                                   },
+                   "OPPORTUNITY":  {
+                                       "type":  "double",
+                                       "isRequired":  false,
+                                       "isReadOnly":  false,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  false,
+                                       "title":  "Сумма"
+                                   },
+                   "IS_MANUAL_OPPORTUNITY":  {
+                                                 "type":  "char",
+                                                 "isRequired":  false,
+                                                 "isReadOnly":  false,
+                                                 "isImmutable":  false,
+                                                 "isMultiple":  false,
+                                                 "isDynamic":  false,
+                                                 "title":  "IS_MANUAL_OPPORTUNITY"
+                                             },
+                   "OPENED":  {
+                                  "type":  "char",
+                                  "isRequired":  false,
+                                  "isReadOnly":  false,
+                                  "isImmutable":  false,
+                                  "isMultiple":  false,
+                                  "isDynamic":  false,
+                                  "title":  "Доступен для всех"
+                              },
+                   "COMMENTS":  {
+                                    "type":  "string",
+                                    "isRequired":  false,
+                                    "isReadOnly":  false,
+                                    "isImmutable":  false,
+                                    "isMultiple":  false,
+                                    "isDynamic":  false,
+                                    "title":  "Комментарий"
+                                },
+                   "HAS_PHONE":  {
+                                     "type":  "char",
+                                     "isRequired":  false,
+                                     "isReadOnly":  true,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "title":  "Задан телефон"
+                                 },
+                   "HAS_EMAIL":  {
+                                     "type":  "char",
+                                     "isRequired":  false,
+                                     "isReadOnly":  true,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "title":  "Задан e-mail"
+                                 },
+                   "HAS_IMOL":  {
+                                    "type":  "char",
+                                    "isRequired":  false,
+                                    "isReadOnly":  true,
+                                    "isImmutable":  false,
+                                    "isMultiple":  false,
+                                    "isDynamic":  false,
+                                    "title":  "Задана открытая линия"
+                                },
+                   "ASSIGNED_BY_ID":  {
+                                          "type":  "user",
+                                          "isRequired":  false,
+                                          "isReadOnly":  false,
+                                          "isImmutable":  false,
+                                          "isMultiple":  false,
+                                          "isDynamic":  false,
+                                          "title":  "Ответственный"
+                                      },
+                   "CREATED_BY_ID":  {
+                                         "type":  "user",
+                                         "isRequired":  false,
+                                         "isReadOnly":  true,
+                                         "isImmutable":  false,
+                                         "isMultiple":  false,
+                                         "isDynamic":  false,
+                                         "title":  "Кем создан"
+                                     },
+                   "MODIFY_BY_ID":  {
+                                        "type":  "user",
+                                        "isRequired":  false,
+                                        "isReadOnly":  true,
+                                        "isImmutable":  false,
+                                        "isMultiple":  false,
+                                        "isDynamic":  false,
+                                        "title":  "Кем изменен"
+                                    },
+                   "MOVED_BY_ID":  {
+                                       "type":  "user",
+                                       "isRequired":  false,
+                                       "isReadOnly":  true,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  false,
+                                       "title":  "MOVED_BY_ID"
+                                   },
+                   "DATE_CREATE":  {
+                                       "type":  "datetime",
+                                       "isRequired":  false,
+                                       "isReadOnly":  true,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  false,
+                                       "title":  "Дата создания"
+                                   },
+                   "DATE_MODIFY":  {
+                                       "type":  "datetime",
+                                       "isRequired":  false,
+                                       "isReadOnly":  true,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  false,
+                                       "title":  "Дата изменения"
+                                   },
+                   "MOVED_TIME":  {
+                                      "type":  "datetime",
+                                      "isRequired":  false,
+                                      "isReadOnly":  true,
+                                      "isImmutable":  false,
+                                      "isMultiple":  false,
+                                      "isDynamic":  false,
+                                      "title":  "MOVED_TIME"
+                                  },
+                   "COMPANY_ID":  {
+                                      "type":  "crm_company",
+                                      "isRequired":  false,
+                                      "isReadOnly":  false,
+                                      "isImmutable":  false,
+                                      "isMultiple":  false,
+                                      "isDynamic":  false,
+                                      "title":  "Компания",
+                                      "settings":  {
+                                                       "parentEntityTypeId":  4
+                                                   }
+                                  },
+                   "CONTACT_ID":  {
+                                      "type":  "crm_contact",
+                                      "isRequired":  false,
+                                      "isReadOnly":  false,
+                                      "isImmutable":  false,
+                                      "isMultiple":  false,
+                                      "isDynamic":  false,
+                                      "isDeprecated":  true,
+                                      "title":  "Контакт"
+                                  },
+                   "CONTACT_IDS":  {
+                                       "type":  "crm_contact",
+                                       "isRequired":  false,
+                                       "isReadOnly":  false,
+                                       "isImmutable":  false,
+                                       "isMultiple":  true,
+                                       "isDynamic":  false,
+                                       "title":  "CONTACT_IDS"
+                                   },
+                   "IS_RETURN_CUSTOMER":  {
+                                              "type":  "char",
+                                              "isRequired":  false,
+                                              "isReadOnly":  true,
+                                              "isImmutable":  false,
+                                              "isMultiple":  false,
+                                              "isDynamic":  false,
+                                              "title":  "Повторный лид"
+                                          },
+                   "DATE_CLOSED":  {
+                                       "type":  "datetime",
+                                       "isRequired":  false,
+                                       "isReadOnly":  true,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  false,
+                                       "title":  "Дата завершения"
+                                   },
+                   "ORIGINATOR_ID":  {
+                                         "type":  "string",
+                                         "isRequired":  false,
+                                         "isReadOnly":  false,
+                                         "isImmutable":  false,
+                                         "isMultiple":  false,
+                                         "isDynamic":  false,
+                                         "title":  "Внешний источник"
+                                     },
+                   "ORIGIN_ID":  {
+                                     "type":  "string",
+                                     "isRequired":  false,
+                                     "isReadOnly":  false,
+                                     "isImmutable":  false,
+                                     "isMultiple":  false,
+                                     "isDynamic":  false,
+                                     "title":  "Идентификатор элемента во внешнем источнике"
+                                 },
+                   "UTM_SOURCE":  {
+                                      "type":  "string",
+                                      "isRequired":  false,
+                                      "isReadOnly":  false,
+                                      "isImmutable":  false,
+                                      "isMultiple":  false,
+                                      "isDynamic":  false,
+                                      "title":  "Рекламная система"
+                                  },
+                   "UTM_MEDIUM":  {
+                                      "type":  "string",
+                                      "isRequired":  false,
+                                      "isReadOnly":  false,
+                                      "isImmutable":  false,
+                                      "isMultiple":  false,
+                                      "isDynamic":  false,
+                                      "title":  "Тип трафика"
+                                  },
+                   "UTM_CAMPAIGN":  {
+                                        "type":  "string",
+                                        "isRequired":  false,
+                                        "isReadOnly":  false,
+                                        "isImmutable":  false,
+                                        "isMultiple":  false,
+                                        "isDynamic":  false,
+                                        "title":  "Обозначение рекламной кампании"
+                                    },
+                   "UTM_CONTENT":  {
+                                       "type":  "string",
+                                       "isRequired":  false,
+                                       "isReadOnly":  false,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  false,
+                                       "title":  "Содержание кампании"
+                                   },
+                   "UTM_TERM":  {
+                                    "type":  "string",
+                                    "isRequired":  false,
+                                    "isReadOnly":  false,
+                                    "isImmutable":  false,
+                                    "isMultiple":  false,
+                                    "isDynamic":  false,
+                                    "title":  "Условие поиска кампании"
+                                },
+                   "LAST_ACTIVITY_TIME":  {
+                                              "type":  "datetime",
+                                              "isRequired":  false,
+                                              "isReadOnly":  false,
+                                              "isImmutable":  false,
+                                              "isMultiple":  false,
+                                              "isDynamic":  false,
+                                              "title":  "LAST_ACTIVITY_TIME"
+                                          },
+                   "LAST_ACTIVITY_BY":  {
+                                            "type":  "user",
+                                            "isRequired":  false,
+                                            "isReadOnly":  false,
+                                            "isImmutable":  false,
+                                            "isMultiple":  false,
+                                            "isDynamic":  false,
+                                            "title":  "LAST_ACTIVITY_BY"
+                                        },
+                   "LAST_COMMUNICATION_TIME":  {
+                                                   "type":  "string",
+                                                   "isRequired":  false,
+                                                   "isReadOnly":  true,
+                                                   "isImmutable":  false,
+                                                   "isMultiple":  false,
+                                                   "isDynamic":  false,
+                                                   "title":  "LAST_COMMUNICATION_TIME"
+                                               },
+                   "PHONE":  {
+                                 "type":  "crm_multifield",
+                                 "isRequired":  false,
+                                 "isReadOnly":  false,
+                                 "isImmutable":  false,
+                                 "isMultiple":  true,
+                                 "isDynamic":  false,
+                                 "title":  "Телефон"
+                             },
+                   "EMAIL":  {
+                                 "type":  "crm_multifield",
+                                 "isRequired":  false,
+                                 "isReadOnly":  false,
+                                 "isImmutable":  false,
+                                 "isMultiple":  true,
+                                 "isDynamic":  false,
+                                 "title":  "E-mail"
+                             },
+                   "WEB":  {
+                               "type":  "crm_multifield",
+                               "isRequired":  false,
+                               "isReadOnly":  false,
+                               "isImmutable":  false,
+                               "isMultiple":  true,
+                               "isDynamic":  false,
+                               "title":  "Сайт"
+                           },
+                   "IM":  {
+                              "type":  "crm_multifield",
+                              "isRequired":  false,
+                              "isReadOnly":  false,
+                              "isImmutable":  false,
+                              "isMultiple":  true,
+                              "isDynamic":  false,
+                              "title":  "Мессенджер"
+                          },
+                   "LINK":  {
+                                "type":  "crm_multifield",
+                                "isRequired":  false,
+                                "isReadOnly":  false,
+                                "isImmutable":  false,
+                                "isMultiple":  true,
+                                "isDynamic":  false,
+                                "title":  "LINK"
+                            },
+                   "UF_CRM_1592563095583":  {
+                                                "type":  "address",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_1592563095583",
+                                                "listLabel":  "Город",
+                                                "formLabel":  "Город",
+                                                "filterLabel":  "Город",
+                                                "settings":  {
+                                                                 "SHOW_MAP":  "Y"
+                                                             }
+                                            },
+                   "UF_CRM_DCT_UID":  {
+                                          "type":  "string",
+                                          "isRequired":  false,
+                                          "isReadOnly":  false,
+                                          "isImmutable":  false,
+                                          "isMultiple":  false,
+                                          "isDynamic":  true,
+                                          "title":  "UF_CRM_DCT_UID",
+                                          "listLabel":  "ДКТ: client_id",
+                                          "formLabel":  "ДКТ: client_id",
+                                          "filterLabel":  "UF_CRM_DCT_UID",
+                                          "settings":  {
+                                                           "SIZE":  20,
+                                                           "ROWS":  1,
+                                                           "REGEXP":  "",
+                                                           "MIN_LENGTH":  0,
+                                                           "MAX_LENGTH":  0,
+                                                           "DEFAULT_VALUE":  ""
+                                                       }
+                                      },
+                   "UF_CRM_DCT_CID":  {
+                                          "type":  "string",
+                                          "isRequired":  false,
+                                          "isReadOnly":  false,
+                                          "isImmutable":  false,
+                                          "isMultiple":  false,
+                                          "isDynamic":  true,
+                                          "title":  "UF_CRM_DCT_CID",
+                                          "listLabel":  "ДКТ: client_cid",
+                                          "formLabel":  "ДКТ: client_cid",
+                                          "filterLabel":  "UF_CRM_DCT_CID",
+                                          "settings":  {
+                                                           "SIZE":  20,
+                                                           "ROWS":  1,
+                                                           "REGEXP":  "",
+                                                           "MIN_LENGTH":  0,
+                                                           "MAX_LENGTH":  0,
+                                                           "DEFAULT_VALUE":  ""
+                                                       }
+                                      },
+                   "UF_CRM_DCT_YA_CID":  {
+                                             "type":  "string",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  false,
+                                             "isDynamic":  true,
+                                             "title":  "UF_CRM_DCT_YA_CID",
+                                             "listLabel":  "ДКТ: ya_client_id",
+                                             "formLabel":  "ДКТ: ya_client_id",
+                                             "filterLabel":  "UF_CRM_DCT_YA_CID",
+                                             "settings":  {
+                                                              "SIZE":  20,
+                                                              "ROWS":  1,
+                                                              "REGEXP":  "",
+                                                              "MIN_LENGTH":  0,
+                                                              "MAX_LENGTH":  0,
+                                                              "DEFAULT_VALUE":  ""
+                                                          }
+                                         },
+                   "UF_CRM_DCT_CITY":  {
+                                           "type":  "string",
+                                           "isRequired":  false,
+                                           "isReadOnly":  false,
+                                           "isImmutable":  false,
+                                           "isMultiple":  false,
+                                           "isDynamic":  true,
+                                           "title":  "UF_CRM_DCT_CITY",
+                                           "listLabel":  "ДКТ: Город",
+                                           "formLabel":  "ДКТ: Город",
+                                           "filterLabel":  "UF_CRM_DCT_CITY",
+                                           "settings":  {
+                                                            "SIZE":  20,
+                                                            "ROWS":  1,
+                                                            "REGEXP":  "",
+                                                            "MIN_LENGTH":  0,
+                                                            "MAX_LENGTH":  0,
+                                                            "DEFAULT_VALUE":  ""
+                                                        }
+                                       },
+                   "UF_CRM_DCT_SOURCE":  {
+                                             "type":  "string",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  false,
+                                             "isDynamic":  true,
+                                             "title":  "UF_CRM_DCT_SOURCE",
+                                             "listLabel":  "ДКТ: Источник",
+                                             "formLabel":  "ДКТ: Источник",
+                                             "filterLabel":  "UF_CRM_DCT_SOURCE",
+                                             "settings":  {
+                                                              "SIZE":  20,
+                                                              "ROWS":  1,
+                                                              "REGEXP":  "",
+                                                              "MIN_LENGTH":  0,
+                                                              "MAX_LENGTH":  0,
+                                                              "DEFAULT_VALUE":  ""
+                                                          }
+                                         },
+                   "UF_CRM_DCT_MEDIUM":  {
+                                             "type":  "string",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  false,
+                                             "isDynamic":  true,
+                                             "title":  "UF_CRM_DCT_MEDIUM",
+                                             "listLabel":  "ДКТ: Канал",
+                                             "formLabel":  "ДКТ: Канал",
+                                             "filterLabel":  "UF_CRM_DCT_MEDIUM",
+                                             "settings":  {
+                                                              "SIZE":  20,
+                                                              "ROWS":  1,
+                                                              "REGEXP":  "",
+                                                              "MIN_LENGTH":  0,
+                                                              "MAX_LENGTH":  0,
+                                                              "DEFAULT_VALUE":  ""
+                                                          }
+                                         },
+                   "UF_CRM_DCT_CAMPAIGN":  {
+                                               "type":  "string",
+                                               "isRequired":  false,
+                                               "isReadOnly":  false,
+                                               "isImmutable":  false,
+                                               "isMultiple":  false,
+                                               "isDynamic":  true,
+                                               "title":  "UF_CRM_DCT_CAMPAIGN",
+                                               "listLabel":  "ДКТ: Кампания",
+                                               "formLabel":  "ДКТ: Кампания",
+                                               "filterLabel":  "UF_CRM_DCT_CAMPAIGN",
+                                               "settings":  {
+                                                                "SIZE":  20,
+                                                                "ROWS":  1,
+                                                                "REGEXP":  "",
+                                                                "MIN_LENGTH":  0,
+                                                                "MAX_LENGTH":  0,
+                                                                "DEFAULT_VALUE":  ""
+                                                            }
+                                           },
+                   "UF_CRM_DCT_CONTENT":  {
+                                              "type":  "string",
+                                              "isRequired":  false,
+                                              "isReadOnly":  false,
+                                              "isImmutable":  false,
+                                              "isMultiple":  false,
+                                              "isDynamic":  true,
+                                              "title":  "UF_CRM_DCT_CONTENT",
+                                              "listLabel":  "ДКТ: Содержимое",
+                                              "formLabel":  "ДКТ: Содержимое",
+                                              "filterLabel":  "UF_CRM_DCT_CONTENT",
+                                              "settings":  {
+                                                               "SIZE":  20,
+                                                               "ROWS":  1,
+                                                               "REGEXP":  "",
+                                                               "MIN_LENGTH":  0,
+                                                               "MAX_LENGTH":  0,
+                                                               "DEFAULT_VALUE":  ""
+                                                           }
+                                          },
+                   "UF_CRM_DCT_TERM":  {
+                                           "type":  "string",
+                                           "isRequired":  false,
+                                           "isReadOnly":  false,
+                                           "isImmutable":  false,
+                                           "isMultiple":  false,
+                                           "isDynamic":  true,
+                                           "title":  "UF_CRM_DCT_TERM",
+                                           "listLabel":  "ДКТ: Что искал",
+                                           "formLabel":  "ДКТ: Что искал",
+                                           "filterLabel":  "UF_CRM_DCT_TERM",
+                                           "settings":  {
+                                                            "SIZE":  20,
+                                                            "ROWS":  1,
+                                                            "REGEXP":  "",
+                                                            "MIN_LENGTH":  0,
+                                                            "MAX_LENGTH":  0,
+                                                            "DEFAULT_VALUE":  ""
+                                                        }
+                                       },
+                   "UF_CRM_DCT_DURATION":  {
+                                               "type":  "string",
+                                               "isRequired":  false,
+                                               "isReadOnly":  false,
+                                               "isImmutable":  false,
+                                               "isMultiple":  false,
+                                               "isDynamic":  true,
+                                               "title":  "UF_CRM_DCT_DURATION",
+                                               "listLabel":  "ДКТ: Время на сайте",
+                                               "formLabel":  "ДКТ: Время на сайте",
+                                               "filterLabel":  "UF_CRM_DCT_DURATION",
+                                               "settings":  {
+                                                                "SIZE":  20,
+                                                                "ROWS":  1,
+                                                                "REGEXP":  "",
+                                                                "MIN_LENGTH":  0,
+                                                                "MAX_LENGTH":  0,
+                                                                "DEFAULT_VALUE":  ""
+                                                            }
+                                           },
+                   "UF_CRM_DCT_PAGE":  {
+                                           "type":  "string",
+                                           "isRequired":  false,
+                                           "isReadOnly":  false,
+                                           "isImmutable":  false,
+                                           "isMultiple":  false,
+                                           "isDynamic":  true,
+                                           "title":  "UF_CRM_DCT_PAGE",
+                                           "listLabel":  "ДКТ: Страница звонка",
+                                           "formLabel":  "ДКТ: Страница звонка",
+                                           "filterLabel":  "UF_CRM_DCT_PAGE",
+                                           "settings":  {
+                                                            "SIZE":  20,
+                                                            "ROWS":  1,
+                                                            "REGEXP":  "",
+                                                            "MIN_LENGTH":  0,
+                                                            "MAX_LENGTH":  0,
+                                                            "DEFAULT_VALUE":  ""
+                                                        }
+                                       },
+                   "UF_CRM_DCT_CONTEXT":  {
+                                              "type":  "string",
+                                              "isRequired":  false,
+                                              "isReadOnly":  false,
+                                              "isImmutable":  false,
+                                              "isMultiple":  false,
+                                              "isDynamic":  true,
+                                              "title":  "UF_CRM_DCT_CONTEXT",
+                                              "listLabel":  "ДКТ: Контекст вызова",
+                                              "formLabel":  "ДКТ: Контекст вызова",
+                                              "filterLabel":  "UF_CRM_DCT_CONTEXT",
+                                              "settings":  {
+                                                               "SIZE":  20,
+                                                               "ROWS":  1,
+                                                               "REGEXP":  "",
+                                                               "MIN_LENGTH":  0,
+                                                               "MAX_LENGTH":  0,
+                                                               "DEFAULT_VALUE":  ""
+                                                           }
+                                          },
+                   "UF_CRM_DCT_CUSTOM":  {
+                                             "type":  "string",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  false,
+                                             "isDynamic":  true,
+                                             "title":  "UF_CRM_DCT_CUSTOM",
+                                             "listLabel":  "ДКТ: Custom",
+                                             "formLabel":  "ДКТ: Custom",
+                                             "filterLabel":  "UF_CRM_DCT_CUSTOM",
+                                             "settings":  {
+                                                              "SIZE":  20,
+                                                              "ROWS":  1,
+                                                              "REGEXP":  "",
+                                                              "MIN_LENGTH":  0,
+                                                              "MAX_LENGTH":  0,
+                                                              "DEFAULT_VALUE":  ""
+                                                          }
+                                         },
+                   "UF_CRM_DCT_WID_NAME":  {
+                                               "type":  "string",
+                                               "isRequired":  false,
+                                               "isReadOnly":  false,
+                                               "isImmutable":  false,
+                                               "isMultiple":  false,
+                                               "isDynamic":  true,
+                                               "title":  "UF_CRM_DCT_WID_NAME",
+                                               "listLabel":  "ДКТ: Имя виджета",
+                                               "formLabel":  "ДКТ: Имя виджета",
+                                               "filterLabel":  "UF_CRM_DCT_WID_NAME",
+                                               "settings":  {
+                                                                "SIZE":  20,
+                                                                "ROWS":  1,
+                                                                "REGEXP":  "",
+                                                                "MIN_LENGTH":  0,
+                                                                "MAX_LENGTH":  0,
+                                                                "DEFAULT_VALUE":  ""
+                                                            }
+                                           },
+                   "UF_CRM_DCT_TYPE":  {
+                                           "type":  "string",
+                                           "isRequired":  false,
+                                           "isReadOnly":  false,
+                                           "isImmutable":  false,
+                                           "isMultiple":  false,
+                                           "isDynamic":  true,
+                                           "title":  "UF_CRM_DCT_TYPE",
+                                           "listLabel":  "ДКТ: Тип заявки",
+                                           "formLabel":  "ДКТ: Тип заявки",
+                                           "filterLabel":  "UF_CRM_DCT_TYPE",
+                                           "settings":  {
+                                                            "SIZE":  20,
+                                                            "ROWS":  1,
+                                                            "REGEXP":  "",
+                                                            "MIN_LENGTH":  0,
+                                                            "MAX_LENGTH":  0,
+                                                            "DEFAULT_VALUE":  ""
+                                                        }
+                                       },
+                   "UF_CRM_ROISTAT":  {
+                                          "type":  "string",
+                                          "isRequired":  false,
+                                          "isReadOnly":  false,
+                                          "isImmutable":  false,
+                                          "isMultiple":  false,
+                                          "isDynamic":  true,
+                                          "title":  "UF_CRM_ROISTAT",
+                                          "listLabel":  "roistat",
+                                          "formLabel":  "roistat",
+                                          "filterLabel":  "UF_CRM_ROISTAT",
+                                          "settings":  {
+                                                           "SIZE":  20,
+                                                           "ROWS":  1,
+                                                           "REGEXP":  "",
+                                                           "MIN_LENGTH":  0,
+                                                           "MAX_LENGTH":  0,
+                                                           "DEFAULT_VALUE":  ""
+                                                       }
+                                      },
+                   "UF_CRM_1595874387":  {
+                                             "type":  "file",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  true,
+                                             "isDynamic":  true,
+                                             "title":  "UF_CRM_1595874387",
+                                             "listLabel":  "Прикрепленные файлы",
+                                             "formLabel":  "Прикрепленные файлы",
+                                             "filterLabel":  "Прикрепленные файлы",
+                                             "settings":  {
+                                                              "SIZE":  20,
+                                                              "LIST_WIDTH":  0,
+                                                              "LIST_HEIGHT":  0,
+                                                              "MAX_SHOW_SIZE":  0,
+                                                              "MAX_ALLOWED_SIZE":  0,
+                                                              "EXTENSIONS":  [
+
+                                                                             ],
+                                                              "TARGET_BLANK":  "Y"
+                                                          }
+                                         },
+                   "UF_CRM_1596517408":  {
+                                             "type":  "string",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  false,
+                                             "isDynamic":  true,
+                                             "title":  "UF_CRM_1596517408",
+                                             "listLabel":  "Источник звонка",
+                                             "formLabel":  "Источник звонка",
+                                             "filterLabel":  "Источник звонка",
+                                             "settings":  {
+                                                              "SIZE":  20,
+                                                              "ROWS":  1,
+                                                              "REGEXP":  "",
+                                                              "MIN_LENGTH":  0,
+                                                              "MAX_LENGTH":  0,
+                                                              "DEFAULT_VALUE":  ""
+                                                          }
+                                         },
+                   "UF_CRM_1605757092":  {
+                                             "type":  "enumeration",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  true,
+                                             "isDynamic":  true,
+                                             "items":  [
+                                                           {
+                                                               "ID":  "90",
+                                                               "VALUE":  "Поиск в интернете"
+                                                           },
+                                                           {
+                                                               "ID":  "88",
+                                                               "VALUE":  "Сайт"
+                                                           },
+                                                           {
+                                                               "ID":  "92",
+                                                               "VALUE":  "Увидел в ТЦ / Мебельный салон"
+                                                           },
+                                                           {
+                                                               "ID":  "168",
+                                                               "VALUE":  "Рекомендация"
+                                                           },
+                                                           {
+                                                               "ID":  "166",
+                                                               "VALUE":  "Соц. сети"
+                                                           },
+                                                           {
+                                                               "ID":  "390",
+                                                               "VALUE":  "E-mail рассылка"
+                                                           },
+                                                           {
+                                                               "ID":  "376",
+                                                               "VALUE":  "Маркетплейсы"
+                                                           },
+                                                           {
+                                                               "ID":  "86",
+                                                               "VALUE":  "Выставка"
+                                                           },
+                                                           {
+                                                               "ID":  "374",
+                                                               "VALUE":  "Ранее общались"
+                                                           },
+                                                           {
+                                                               "ID":  "94",
+                                                               "VALUE":  "Другое"
+                                                           }
+                                                       ],
+                                             "title":  "UF_CRM_1605757092",
+                                             "listLabel":  "откуда Вы о Нас узнали",
+                                             "formLabel":  "откуда Вы о Нас узнали",
+                                             "filterLabel":  "откуда Вы о Нас узнали",
+                                             "settings":  {
+                                                              "DISPLAY":  "LIST",
+                                                              "LIST_HEIGHT":  1,
+                                                              "CAPTION_NO_VALUE":  "",
+                                                              "SHOW_NO_VALUE":  "Y"
+                                                          }
+                                         },
+                   "UF_CRM_1605758130":  {
+                                             "type":  "string",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  false,
+                                             "isDynamic":  true,
+                                             "title":  "UF_CRM_1605758130",
+                                             "listLabel":  "Количество салонов",
+                                             "formLabel":  "Количество салонов",
+                                             "filterLabel":  "Количество салонов",
+                                             "settings":  {
+                                                              "SIZE":  20,
+                                                              "ROWS":  1,
+                                                              "REGEXP":  "",
+                                                              "MIN_LENGTH":  0,
+                                                              "MAX_LENGTH":  0,
+                                                              "DEFAULT_VALUE":  ""
+                                                          }
+                                         },
+                   "UF_CRM_1610601270563":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_1610601270563",
+                                                "listLabel":  "Производитель кухонь и корпусной мебели, сотрудничают \"Ваша мебель\" Димитровград, Пенза",
+                                                "formLabel":  "Производитель кухонь и корпусной мебели, сотрудничают \"Ваша мебель\" Димитровград, Пенза",
+                                                "filterLabel":  "Производитель кухонь и корпусной мебели, сотрудничают \"Ваша мебель\" Димитровград, Пенза",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  null
+                                                             }
+                                            },
+                   "UF_CRM_1615812138495":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_1615812138495",
+                                                "listLabel":  "специализация",
+                                                "formLabel":  "специализация",
+                                                "filterLabel":  "специализация",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  null
+                                                             }
+                                            },
+                   "UF_CRM_1615812162371":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_1615812162371",
+                                                "listLabel":  "с кем работают",
+                                                "formLabel":  "с кем работают",
+                                                "filterLabel":  "с кем работают",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  null
+                                                             }
+                                            },
+                   "UF_CRM_1615812284229":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_1615812284229",
+                                                "listLabel":  "площадь салона",
+                                                "formLabel":  "площадь салона",
+                                                "filterLabel":  "площадь салона",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  null
+                                                             }
+                                            },
+                   "UF_CRM_1616061732993":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_1616061732993",
+                                                "listLabel":  "Заметки",
+                                                "formLabel":  "Заметки",
+                                                "filterLabel":  "Заметки",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  null
+                                                             }
+                                            },
+                   "UF_CRM_OLCHATWASTATS":  {
+                                                "type":  "rest_26_olchat_wa_stats",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_OLCHATWASTATS",
+                                                "listLabel":  "OLChat — статусы и чаты",
+                                                "formLabel":  "OLChat — статусы и чаты",
+                                                "filterLabel":  "UF_CRM_OLCHATWASTATS",
+                                                "settings":  [
+
+                                                             ]
+                                            },
+                   "UF_CRM_LEAD_1695295574440":  {
+                                                     "type":  "double",
+                                                     "isRequired":  false,
+                                                     "isReadOnly":  false,
+                                                     "isImmutable":  false,
+                                                     "isMultiple":  false,
+                                                     "isDynamic":  true,
+                                                     "title":  "UF_CRM_LEAD_1695295574440",
+                                                     "listLabel":  "",
+                                                     "formLabel":  "Количество магазинов",
+                                                     "filterLabel":  "",
+                                                     "settings":  {
+                                                                      "PRECISION":  2,
+                                                                      "SIZE":  20,
+                                                                      "MIN_VALUE":  0,
+                                                                      "MAX_VALUE":  0,
+                                                                      "DEFAULT_VALUE":  null
+                                                                  }
+                                                 },
+                   "UF_CRM_1738583894731":  {
+                                                "type":  "enumeration",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "items":  [
+                                                              {
+                                                                  "ID":  "398",
+                                                                  "VALUE":  "Входящий"
+                                                              },
+                                                              {
+                                                                  "ID":  "400",
+                                                                  "VALUE":  "Исходящий"
+                                                              }
+                                                          ],
+                                                "title":  "UF_CRM_1738583894731",
+                                                "listLabel":  "Тип лида",
+                                                "formLabel":  "Тип лида",
+                                                "filterLabel":  "Тип лида",
+                                                "settings":  {
+                                                                 "DISPLAY":  "UI",
+                                                                 "LIST_HEIGHT":  1,
+                                                                 "CAPTION_NO_VALUE":  "",
+                                                                 "SHOW_NO_VALUE":  "Y"
+                                                             }
+                                            },
+                   "UF_CRM_CALLTOUCHJQDR":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_CALLTOUCHJQDR",
+                                                "listLabel":  "ID сайта в Calltouch",
+                                                "formLabel":  "ID сайта в Calltouch",
+                                                "filterLabel":  "UF_CRM_CALLTOUCHJQDR",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  ""
+                                                             }
+                                            },
+                   "UF_CRM_CALLTOUCH9YLE":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_CALLTOUCH9YLE",
+                                                "listLabel":  "ID звонка в Calltouch",
+                                                "formLabel":  "ID звонка в Calltouch",
+                                                "filterLabel":  "UF_CRM_CALLTOUCH9YLE",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  ""
+                                                             }
+                                            },
+                   "UF_CRM_CALLTOUCHA3H5":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_CALLTOUCHA3H5",
+                                                "listLabel":  "ID заявки в Calltouch",
+                                                "formLabel":  "ID заявки в Calltouch",
+                                                "filterLabel":  "UF_CRM_CALLTOUCHA3H5",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  ""
+                                                             }
+                                            },
+                   "UF_CRM_INSTAGRAM_WZ":  {
+                                               "type":  "string",
+                                               "isRequired":  false,
+                                               "isReadOnly":  false,
+                                               "isImmutable":  false,
+                                               "isMultiple":  false,
+                                               "isDynamic":  true,
+                                               "title":  "UF_CRM_INSTAGRAM_WZ",
+                                               "listLabel":  "Instagram_WZ",
+                                               "formLabel":  "Instagram_WZ",
+                                               "filterLabel":  "UF_CRM_INSTAGRAM_WZ",
+                                               "settings":  {
+                                                                "SIZE":  20,
+                                                                "ROWS":  1,
+                                                                "REGEXP":  "",
+                                                                "MIN_LENGTH":  0,
+                                                                "MAX_LENGTH":  0,
+                                                                "DEFAULT_VALUE":  ""
+                                                            }
+                                           },
+                   "UF_CRM_VK_WZ":  {
+                                        "type":  "string",
+                                        "isRequired":  false,
+                                        "isReadOnly":  false,
+                                        "isImmutable":  false,
+                                        "isMultiple":  false,
+                                        "isDynamic":  true,
+                                        "title":  "UF_CRM_VK_WZ",
+                                        "listLabel":  "VK_WZ",
+                                        "formLabel":  "VK_WZ",
+                                        "filterLabel":  "UF_CRM_VK_WZ",
+                                        "settings":  {
+                                                         "SIZE":  20,
+                                                         "ROWS":  1,
+                                                         "REGEXP":  "",
+                                                         "MIN_LENGTH":  0,
+                                                         "MAX_LENGTH":  0,
+                                                         "DEFAULT_VALUE":  ""
+                                                     }
+                                    },
+                   "UF_CRM_AVITO_WZ":  {
+                                           "type":  "string",
+                                           "isRequired":  false,
+                                           "isReadOnly":  false,
+                                           "isImmutable":  false,
+                                           "isMultiple":  false,
+                                           "isDynamic":  true,
+                                           "title":  "UF_CRM_AVITO_WZ",
+                                           "listLabel":  "Avito_WZ",
+                                           "formLabel":  "Avito_WZ",
+                                           "filterLabel":  "UF_CRM_AVITO_WZ",
+                                           "settings":  {
+                                                            "SIZE":  20,
+                                                            "ROWS":  1,
+                                                            "REGEXP":  "",
+                                                            "MIN_LENGTH":  0,
+                                                            "MAX_LENGTH":  0,
+                                                            "DEFAULT_VALUE":  ""
+                                                        }
+                                       },
+                   "UF_CRM_TELEGRAMUSERNAME_WZ":  {
+                                                      "type":  "string",
+                                                      "isRequired":  false,
+                                                      "isReadOnly":  false,
+                                                      "isImmutable":  false,
+                                                      "isMultiple":  false,
+                                                      "isDynamic":  true,
+                                                      "title":  "UF_CRM_TELEGRAMUSERNAME_WZ",
+                                                      "listLabel":  "TelegramUsername_WZ",
+                                                      "formLabel":  "TelegramUsername_WZ",
+                                                      "filterLabel":  "UF_CRM_TELEGRAMUSERNAME_WZ",
+                                                      "settings":  {
+                                                                       "SIZE":  20,
+                                                                       "ROWS":  1,
+                                                                       "REGEXP":  "",
+                                                                       "MIN_LENGTH":  0,
+                                                                       "MAX_LENGTH":  0,
+                                                                       "DEFAULT_VALUE":  ""
+                                                                   }
+                                                  },
+                   "UF_CRM_TELEGRAMID_WZ":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_TELEGRAMID_WZ",
+                                                "listLabel":  "TelegramId_WZ",
+                                                "formLabel":  "TelegramId_WZ",
+                                                "filterLabel":  "UF_CRM_TELEGRAMID_WZ",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  ""
+                                                             }
+                                            },
+                   "UF_CRM_CHECKBOX":  {
+                                           "type":  "string",
+                                           "isRequired":  false,
+                                           "isReadOnly":  false,
+                                           "isImmutable":  false,
+                                           "isMultiple":  false,
+                                           "isDynamic":  true,
+                                           "title":  "UF_CRM_CHECKBOX",
+                                           "listLabel":  "UF_CRM_CHECKBOX",
+                                           "formLabel":  "Checkbox",
+                                           "filterLabel":  "UF_CRM_CHECKBOX",
+                                           "settings":  {
+                                                            "SIZE":  20,
+                                                            "ROWS":  1,
+                                                            "REGEXP":  "",
+                                                            "MIN_LENGTH":  0,
+                                                            "MAX_LENGTH":  0,
+                                                            "DEFAULT_VALUE":  ""
+                                                        }
+                                       },
+                   "UF_CRM_TRANID":  {
+                                         "type":  "string",
+                                         "isRequired":  false,
+                                         "isReadOnly":  false,
+                                         "isImmutable":  false,
+                                         "isMultiple":  false,
+                                         "isDynamic":  true,
+                                         "title":  "UF_CRM_TRANID",
+                                         "listLabel":  "UF_CRM_TRANID",
+                                         "formLabel":  "tranid",
+                                         "filterLabel":  "UF_CRM_TRANID",
+                                         "settings":  {
+                                                          "SIZE":  20,
+                                                          "ROWS":  1,
+                                                          "REGEXP":  "",
+                                                          "MIN_LENGTH":  0,
+                                                          "MAX_LENGTH":  0,
+                                                          "DEFAULT_VALUE":  ""
+                                                      }
+                                     },
+                   "UF_CRM_IMYA":  {
+                                       "type":  "string",
+                                       "isRequired":  false,
+                                       "isReadOnly":  false,
+                                       "isImmutable":  false,
+                                       "isMultiple":  false,
+                                       "isDynamic":  true,
+                                       "title":  "UF_CRM_IMYA",
+                                       "listLabel":  "UF_CRM_IMYA",
+                                       "formLabel":  "Имя",
+                                       "filterLabel":  "UF_CRM_IMYA",
+                                       "settings":  {
+                                                        "SIZE":  20,
+                                                        "ROWS":  1,
+                                                        "REGEXP":  "",
+                                                        "MIN_LENGTH":  0,
+                                                        "MAX_LENGTH":  0,
+                                                        "DEFAULT_VALUE":  ""
+                                                    }
+                                   },
+                   "UF_CRM_GOROD":  {
+                                        "type":  "string",
+                                        "isRequired":  false,
+                                        "isReadOnly":  false,
+                                        "isImmutable":  false,
+                                        "isMultiple":  false,
+                                        "isDynamic":  true,
+                                        "title":  "UF_CRM_GOROD",
+                                        "listLabel":  "UF_CRM_GOROD",
+                                        "formLabel":  "Город",
+                                        "filterLabel":  "UF_CRM_GOROD",
+                                        "settings":  {
+                                                         "SIZE":  20,
+                                                         "ROWS":  1,
+                                                         "REGEXP":  "",
+                                                         "MIN_LENGTH":  0,
+                                                         "MAX_LENGTH":  0,
+                                                         "DEFAULT_VALUE":  ""
+                                                     }
+                                    },
+                   "UF_CRM_ZADAITEVOPROS":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_ZADAITEVOPROS",
+                                                "listLabel":  "UF_CRM_ZADAITEVOPROS",
+                                                "formLabel":  "Задайте_вопрос",
+                                                "filterLabel":  "UF_CRM_ZADAITEVOPROS",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  ""
+                                                             }
+                                            },
+                   "UF_CRM_YA_CID":  {
+                                         "type":  "string",
+                                         "isRequired":  false,
+                                         "isReadOnly":  false,
+                                         "isImmutable":  false,
+                                         "isMultiple":  false,
+                                         "isDynamic":  true,
+                                         "title":  "UF_CRM_YA_CID",
+                                         "listLabel":  "Yandex Client Id B242YA",
+                                         "formLabel":  "Yandex Client Id B242YA",
+                                         "filterLabel":  "UF_CRM_YA_CID",
+                                         "settings":  {
+                                                          "SIZE":  20,
+                                                          "ROWS":  1,
+                                                          "REGEXP":  "",
+                                                          "MIN_LENGTH":  0,
+                                                          "MAX_LENGTH":  0,
+                                                          "DEFAULT_VALUE":  ""
+                                                      }
+                                     },
+                   "UF_CRM_YA_COUNTER_ID":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_YA_COUNTER_ID",
+                                                "listLabel":  "Yandex Counter Id B242YA",
+                                                "formLabel":  "Yandex Counter Id B242YA",
+                                                "filterLabel":  "UF_CRM_YA_COUNTER_ID",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  ""
+                                                             }
+                                            },
+                   "UF_CRM_MAXUSERNAME_WZ":  {
+                                                 "type":  "string",
+                                                 "isRequired":  false,
+                                                 "isReadOnly":  false,
+                                                 "isImmutable":  false,
+                                                 "isMultiple":  false,
+                                                 "isDynamic":  true,
+                                                 "title":  "UF_CRM_MAXUSERNAME_WZ",
+                                                 "listLabel":  "MaxUsername_WZ",
+                                                 "formLabel":  "MaxUsername_WZ",
+                                                 "filterLabel":  "UF_CRM_MAXUSERNAME_WZ",
+                                                 "settings":  {
+                                                                  "SIZE":  20,
+                                                                  "ROWS":  1,
+                                                                  "REGEXP":  "",
+                                                                  "MIN_LENGTH":  0,
+                                                                  "MAX_LENGTH":  0,
+                                                                  "DEFAULT_VALUE":  ""
+                                                              }
+                                             },
+                   "UF_CRM_MAXID_WZ":  {
+                                           "type":  "string",
+                                           "isRequired":  false,
+                                           "isReadOnly":  false,
+                                           "isImmutable":  false,
+                                           "isMultiple":  false,
+                                           "isDynamic":  true,
+                                           "title":  "UF_CRM_MAXID_WZ",
+                                           "listLabel":  "MaxId_WZ",
+                                           "formLabel":  "MaxId_WZ",
+                                           "filterLabel":  "UF_CRM_MAXID_WZ",
+                                           "settings":  {
+                                                            "SIZE":  20,
+                                                            "ROWS":  1,
+                                                            "REGEXP":  "",
+                                                            "MIN_LENGTH":  0,
+                                                            "MAX_LENGTH":  0,
+                                                            "DEFAULT_VALUE":  ""
+                                                        }
+                                       },
+                   "UF_CRM_1761336219031":  {
+                                                "type":  "enumeration",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "items":  [
+                                                              {
+                                                                  "ID":  "430",
+                                                                  "VALUE":  "Юр. лицо"
+                                                              },
+                                                              {
+                                                                  "ID":  "432",
+                                                                  "VALUE":  "Физ. лицо"
+                                                              },
+                                                              {
+                                                                  "ID":  "434",
+                                                                  "VALUE":  "Дизайнер"
+                                                              }
+                                                          ],
+                                                "title":  "UF_CRM_1761336219031",
+                                                "listLabel":  "Тип сделки",
+                                                "formLabel":  "Тип сделки",
+                                                "filterLabel":  "Тип сделки",
+                                                "settings":  {
+                                                                 "DISPLAY":  "UI",
+                                                                 "LIST_HEIGHT":  1,
+                                                                 "CAPTION_NO_VALUE":  "",
+                                                                 "SHOW_NO_VALUE":  "Y"
+                                                             }
+                                            },
+                   "UF_CRM_1761336281622":  {
+                                                "type":  "string",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  true,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_1761336281622",
+                                                "listLabel":  "Товары",
+                                                "formLabel":  "Товары",
+                                                "filterLabel":  "Товары",
+                                                "settings":  {
+                                                                 "SIZE":  20,
+                                                                 "ROWS":  1,
+                                                                 "REGEXP":  "",
+                                                                 "MIN_LENGTH":  0,
+                                                                 "MAX_LENGTH":  0,
+                                                                 "DEFAULT_VALUE":  ""
+                                                             }
+                                            },
+                   "UF_CRM_1761336384612":  {
+                                                "type":  "date",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "title":  "UF_CRM_1761336384612",
+                                                "listLabel":  "Дата доставки",
+                                                "formLabel":  "Дата доставки",
+                                                "filterLabel":  "Дата доставки",
+                                                "settings":  {
+                                                                 "DEFAULT_VALUE":  {
+                                                                                       "TYPE":  "NONE",
+                                                                                       "VALUE":  ""
+                                                                                   }
+                                                             }
+                                            },
+                   "UF_CRM_1761336538":  {
+                                             "type":  "employee",
+                                             "isRequired":  false,
+                                             "isReadOnly":  false,
+                                             "isImmutable":  false,
+                                             "isMultiple":  false,
+                                             "isDynamic":  true,
+                                             "title":  "UF_CRM_1761336538",
+                                             "listLabel":  "Менеджер по продажам",
+                                             "formLabel":  "Менеджер по продажам",
+                                             "filterLabel":  "Менеджер по продажам",
+                                             "settings":  [
+
+                                                          ]
+                                         },
+                   "UF_CRM_1761336928222":  {
+                                                "type":  "enumeration",
+                                                "isRequired":  false,
+                                                "isReadOnly":  false,
+                                                "isImmutable":  false,
+                                                "isMultiple":  false,
+                                                "isDynamic":  true,
+                                                "items":  [
+                                                              {
+                                                                  "ID":  "436",
+                                                                  "VALUE":  "Дорого"
+                                                              },
+                                                              {
+                                                                  "ID":  "438",
+                                                                  "VALUE":  "Долго"
+                                                              },
+                                                              {
+                                                                  "ID":  "440",
+                                                                  "VALUE":  "Не устроили сроки"
+                                                              },
+                                                              {
+                                                                  "ID":  "442",
+                                                                  "VALUE":  "Нет технической возможности"
+                                                              },
+                                                              {
+                                                                  "ID":  "444",
+                                                                  "VALUE":  "Спам"
+                                                              },
+                                                              {
+                                                                  "ID":  "446",
+                                                                  "VALUE":  "Другое"
+                                                              }
+                                                          ],
+                                                "title":  "UF_CRM_1761336928222",
+                                                "listLabel":  "Причины",
+                                                "formLabel":  "Причины",
+                                                "filterLabel":  "Причины",
+                                                "settings":  {
+                                                                 "DISPLAY":  "UI",
+                                                                 "LIST_HEIGHT":  1,
+                                                                 "CAPTION_NO_VALUE":  "",
+                                                                 "SHOW_NO_VALUE":  "Y"
+                                                             }
+                                            }
+               },
+    "time":  {
+                 "start":  1763811570,
+                 "finish":  1763811570.718328,
+                 "duration":  0.7183279991149902,
+                 "processing":  0,
+                 "date_start":  "2025-11-22T14:39:30+03:00",
+                 "date_finish":  "2025-11-22T14:39:30+03:00",
+                 "operating_reset_at":  1763812170,
+                 "operating":  0
+             }
+}

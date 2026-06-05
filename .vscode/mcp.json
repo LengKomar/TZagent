@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "b24-dev-mcp": {
+      "url": "https://mcp-dev.bitrix24.tech/mcp",
+      "type": "http"
+    },
+    "bitrix24-mcp": {
+      "command": "c:\\Users\\Алексей\\Documents\\Waveris\\.venv\\Scripts\\uvx.exe",
+      "args": ["bitrix24-mcp"],
+      "env": {
+        "BITRIX_WEBHOOK_URL": "https://ЗАМЕНИТЬ.bitrix24.ru/rest/USER_ID/WEBHOOK_KEY/"
+      }
+    }
+  },
+  "inputs": []
+}
